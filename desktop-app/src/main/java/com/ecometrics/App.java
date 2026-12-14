@@ -83,7 +83,7 @@ public class App extends Application {
 
     @Override
     public void start(Stage stage) {
-        Application.setUserAgentStylesheet(new PrimerLight().getUserAgentStylesheet());
+        Application.setUserAgentStylesheet(new NordDark().getUserAgentStylesheet());
 
         dietBox.setValue("mixed");
         dietBox.setMaxWidth(Double.MAX_VALUE);
@@ -105,15 +105,13 @@ public class App extends Application {
         HBox.setHgrow(spacer, Priority.ALWAYS);
 
         List<Theme> themes = List.of(
-                new PrimerLight(),
-                new PrimerDark(),
-                new NordLight(),
-                new NordDark()
+                new NordDark(),
+                new NordLight()
         );
         ComboBox<String> themeSwitcher = new ComboBox<>(
                 FXCollections.observableArrayList(themes.stream().map(Theme::getName).toList())
         );
-        themeSwitcher.setValue("Primer Light");
+        themeSwitcher.setValue("Nord Dark");
         themeSwitcher.setOnAction(e -> {
             int idx = themeSwitcher.getSelectionModel().getSelectedIndex();
             if (idx >= 0) {
