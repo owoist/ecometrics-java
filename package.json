@@ -1,0 +1,13 @@
+{
+  "name": "ecometrics-suite",
+  "private": true,
+  "scripts": {
+    "setup": "npm install && npm --prefix backend install && npm --prefix backend run seed",
+    "mongo:up": "docker start ecometrics-mongo || docker run -d --name ecometrics-mongo -p 27017:27017 mongo:7",
+    "dev": "concurrently --kill-others --names \"BACKEND,JAVAFX\" -c \"green,cyan\" \"npm --prefix backend start\" \"wait-on http://localhost:4000/api/benchmarks && mvn -f desktop-app/pom.xml javafx:run\""
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0",
+    "wait-on": "^9.5.1"
+  }
+}

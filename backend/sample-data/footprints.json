@@ -1,0 +1,7108 @@
+[
+  {
+    "userId": "sample-user-01",
+    "month": "2026-02",
+    "inputs": {
+      "kwh": 319,
+      "diet": "vegetarian",
+      "km": {
+        "car": 445,
+        "bike": 30,
+        "bus": 40,
+        "rail": 10,
+        "flight": 0
+      },
+      "lpgKg": 6.2,
+      "wasteKg": 27
+    }
+  },
+  {
+    "userId": "sample-user-01",
+    "month": "2026-04",
+    "inputs": {
+      "kwh": 483,
+      "diet": "vegetarian",
+      "km": {
+        "car": 430,
+        "bike": 30,
+        "bus": 40,
+        "rail": 15,
+        "flight": 0
+      },
+      "lpgKg": 6.2,
+      "wasteKg": 26
+    }
+  },
+  {
+    "userId": "sample-user-01",
+    "month": "2026-05",
+    "inputs": {
+      "kwh": 502,
+      "diet": "vegetarian",
+      "km": {
+        "car": 355,
+        "bike": 30,
+        "bus": 50,
+        "rail": 15,
+        "flight": 0
+      },
+      "lpgKg": 5.6,
+      "wasteKg": 24
+    }
+  },
+  {
+    "userId": "sample-user-01",
+    "month": "2026-06",
+    "inputs": {
+      "kwh": 396,
+      "diet": "vegetarian",
+      "km": {
+        "car": 390,
+        "bike": 25,
+        "bus": 45,
+        "rail": 15,
+        "flight": 0
+      },
+      "lpgKg": 5.4,
+      "wasteKg": 23
+    }
+  },
+  {
+    "userId": "sample-user-01",
+    "month": "2026-07",
+    "inputs": {
+      "kwh": 349,
+      "diet": "vegetarian",
+      "km": {
+        "car": 395,
+        "bike": 30,
+        "bus": 50,
+        "rail": 15,
+        "flight": 700
+      },
+      "lpgKg": 5.7,
+      "wasteKg": 22
+    }
+  },
+  {
+    "userId": "sample-user-01",
+    "month": "2026-08",
+    "inputs": {
+      "kwh": 361,
+      "diet": "vegetarian",
+      "km": {
+        "car": 370,
+        "bike": 30,
+        "bus": 45,
+        "rail": 10,
+        "flight": 0
+      },
+      "lpgKg": 5.1,
+      "wasteKg": 26
+    }
+  },
+  {
+    "userId": "sample-user-01",
+    "month": "2026-09",
+    "inputs": {
+      "kwh": 343,
+      "diet": "vegetarian",
+      "km": {
+        "car": 305,
+        "bike": 30,
+        "bus": 45,
+        "rail": 15,
+        "flight": 0
+      },
+      "lpgKg": 5.9,
+      "wasteKg": 22
+    }
+  },
+  {
+    "userId": "sample-user-01",
+    "month": "2026-10",
+    "inputs": {
+      "kwh": 296,
+      "diet": "vegetarian",
+      "km": {
+        "car": 350,
+        "bike": 25,
+        "bus": 50,
+        "rail": 15,
+        "flight": 0
+      },
+      "lpgKg": 5.2,
+      "wasteKg": 24
+    }
+  },
+  {
+    "userId": "sample-user-01",
+    "month": "2026-11",
+    "inputs": {
+      "kwh": 226,
+      "diet": "vegetarian",
+      "km": {
+        "car": 350,
+        "bike": 30,
+        "bus": 45,
+        "rail": 15,
+        "flight": 1700
+      },
+      "lpgKg": 5.7,
+      "wasteKg": 20
+    }
+  },
+  {
+    "userId": "sample-user-02",
+    "month": "2026-01",
+    "inputs": {
+      "kwh": 114,
+      "diet": "mixed",
+      "km": {
+        "car": 10,
+        "bike": 685,
+        "bus": 70,
+        "rail": 40,
+        "flight": 0
+      },
+      "lpgKg": 5.2,
+      "wasteKg": 17
+    }
+  },
+  {
+    "userId": "sample-user-02",
+    "month": "2026-02",
+    "inputs": {
+      "kwh": 121,
+      "diet": "mixed",
+      "km": {
+        "car": 10,
+        "bike": 670,
+        "bus": 70,
+        "rail": 40,
+        "flight": 0
+      },
+      "lpgKg": 6.4,
+      "wasteKg": 16
+    }
+  },
+  {
+    "userId": "sample-user-02",
+    "month": "2026-03",
+    "inputs": {
+      "kwh": 141,
+      "diet": "mixed",
+      "km": {
+        "car": 10,
+        "bike": 665,
+        "bus": 80,
+        "rail": 40,
+        "flight": 0
+      },
+      "lpgKg": 6.3,
+      "wasteKg": 15
+    }
+  },
+  {
+    "userId": "sample-user-02",
+    "month": "2026-04",
+    "inputs": {
+      "kwh": 194,
+      "diet": "mixed",
+      "km": {
+        "car": 10,
+        "bike": 690,
+        "bus": 75,
+        "rail": 45,
+        "flight": 0
+      },
+      "lpgKg": 5.5,
+      "wasteKg": 15
+    }
+  },
+  {
+    "userId": "sample-user-02",
+    "month": "2026-05",
+    "inputs": {
+      "kwh": 177,
+      "diet": "mixed",
+      "km": {
+        "car": 10,
+        "bike": 585,
+        "bus": 70,
+        "rail": 45,
+        "flight": 0
+      },
+      "lpgKg": 5.7,
+      "wasteKg": 15
+    }
+  },
+  {
+    "userId": "sample-user-02",
+    "month": "2026-06",
+    "inputs": {
+      "kwh": 175,
+      "diet": "mixed",
+      "km": {
+        "car": 10,
+        "bike": 640,
+        "bus": 80,
+        "rail": 40,
+        "flight": 0
+      },
+      "lpgKg": 6,
+      "wasteKg": 15
+    }
+  },
+  {
+    "userId": "sample-user-02",
+    "month": "2026-07",
+    "inputs": {
+      "kwh": 139,
+      "diet": "mixed",
+      "km": {
+        "car": 10,
+        "bike": 680,
+        "bus": 85,
+        "rail": 35,
+        "flight": 0
+      },
+      "lpgKg": 5.6,
+      "wasteKg": 13
+    }
+  },
+  {
+    "userId": "sample-user-02",
+    "month": "2026-08",
+    "inputs": {
+      "kwh": 113,
+      "diet": "mixed",
+      "km": {
+        "car": 10,
+        "bike": 625,
+        "bus": 85,
+        "rail": 45,
+        "flight": 0
+      },
+      "lpgKg": 5.4,
+      "wasteKg": 14
+    }
+  },
+  {
+    "userId": "sample-user-02",
+    "month": "2026-09",
+    "inputs": {
+      "kwh": 132,
+      "diet": "mixed",
+      "km": {
+        "car": 10,
+        "bike": 625,
+        "bus": 80,
+        "rail": 40,
+        "flight": 0
+      },
+      "lpgKg": 5.2,
+      "wasteKg": 14
+    }
+  },
+  {
+    "userId": "sample-user-02",
+    "month": "2026-10",
+    "inputs": {
+      "kwh": 122,
+      "diet": "mixed",
+      "km": {
+        "car": 10,
+        "bike": 600,
+        "bus": 90,
+        "rail": 45,
+        "flight": 0
+      },
+      "lpgKg": 6.4,
+      "wasteKg": 13
+    }
+  },
+  {
+    "userId": "sample-user-02",
+    "month": "2026-11",
+    "inputs": {
+      "kwh": 95,
+      "diet": "mixed",
+      "km": {
+        "car": 10,
+        "bike": 700,
+        "bus": 90,
+        "rail": 45,
+        "flight": 0
+      },
+      "lpgKg": 6,
+      "wasteKg": 12
+    }
+  },
+  {
+    "userId": "sample-user-03",
+    "month": "2025-12",
+    "inputs": {
+      "kwh": 72,
+      "diet": "mixed",
+      "km": {
+        "car": 40,
+        "bike": 20,
+        "bus": 245,
+        "rail": 65,
+        "flight": 0
+      },
+      "lpgKg": 3.4,
+      "wasteKg": 8
+    }
+  },
+  {
+    "userId": "sample-user-03",
+    "month": "2026-01",
+    "inputs": {
+      "kwh": 66,
+      "diet": "mixed",
+      "km": {
+        "car": 40,
+        "bike": 20,
+        "bus": 235,
+        "rail": 70,
+        "flight": 0
+      },
+      "lpgKg": 3.1,
+      "wasteKg": 9
+    }
+  },
+  {
+    "userId": "sample-user-03",
+    "month": "2026-03",
+    "inputs": {
+      "kwh": 86,
+      "diet": "mixed",
+      "km": {
+        "car": 35,
+        "bike": 20,
+        "bus": 280,
+        "rail": 60,
+        "flight": 0
+      },
+      "lpgKg": 2.9,
+      "wasteKg": 7
+    }
+  },
+  {
+    "userId": "sample-user-03",
+    "month": "2026-04",
+    "inputs": {
+      "kwh": 111,
+      "diet": "mixed",
+      "km": {
+        "car": 30,
+        "bike": 20,
+        "bus": 265,
+        "rail": 65,
+        "flight": 0
+      },
+      "lpgKg": 3.4,
+      "wasteKg": 8
+    }
+  },
+  {
+    "userId": "sample-user-03",
+    "month": "2026-05",
+    "inputs": {
+      "kwh": 98,
+      "diet": "mixed",
+      "km": {
+        "car": 35,
+        "bike": 15,
+        "bus": 250,
+        "rail": 60,
+        "flight": 0
+      },
+      "lpgKg": 3.6,
+      "wasteKg": 8
+    }
+  },
+  {
+    "userId": "sample-user-03",
+    "month": "2026-06",
+    "inputs": {
+      "kwh": 108,
+      "diet": "mixed",
+      "km": {
+        "car": 35,
+        "bike": 20,
+        "bus": 255,
+        "rail": 65,
+        "flight": 0
+      },
+      "lpgKg": 3.1,
+      "wasteKg": 8
+    }
+  },
+  {
+    "userId": "sample-user-03",
+    "month": "2026-07",
+    "inputs": {
+      "kwh": 80,
+      "diet": "mixed",
+      "km": {
+        "car": 30,
+        "bike": 20,
+        "bus": 305,
+        "rail": 70,
+        "flight": 0
+      },
+      "lpgKg": 2.9,
+      "wasteKg": 7
+    }
+  },
+  {
+    "userId": "sample-user-03",
+    "month": "2026-08",
+    "inputs": {
+      "kwh": 80,
+      "diet": "mixed",
+      "km": {
+        "car": 30,
+        "bike": 20,
+        "bus": 260,
+        "rail": 60,
+        "flight": 0
+      },
+      "lpgKg": 3.2,
+      "wasteKg": 7
+    }
+  },
+  {
+    "userId": "sample-user-03",
+    "month": "2026-09",
+    "inputs": {
+      "kwh": 77,
+      "diet": "mixed",
+      "km": {
+        "car": 30,
+        "bike": 20,
+        "bus": 290,
+        "rail": 70,
+        "flight": 0
+      },
+      "lpgKg": 3,
+      "wasteKg": 6
+    }
+  },
+  {
+    "userId": "sample-user-03",
+    "month": "2026-11",
+    "inputs": {
+      "kwh": 51,
+      "diet": "mixed",
+      "km": {
+        "car": 30,
+        "bike": 20,
+        "bus": 285,
+        "rail": 65,
+        "flight": 0
+      },
+      "lpgKg": 3.5,
+      "wasteKg": 6
+    }
+  },
+  {
+    "userId": "sample-user-04",
+    "month": "2025-12",
+    "inputs": {
+      "kwh": 168,
+      "diet": "meat_heavy",
+      "km": {
+        "car": 430,
+        "bike": 15,
+        "bus": 45,
+        "rail": 5,
+        "flight": 0
+      },
+      "lpgKg": 7.7,
+      "wasteKg": 29
+    }
+  },
+  {
+    "userId": "sample-user-04",
+    "month": "2026-01",
+    "inputs": {
+      "kwh": 157,
+      "diet": "meat_heavy",
+      "km": {
+        "car": 385,
+        "bike": 15,
+        "bus": 55,
+        "rail": 5,
+        "flight": 0
+      },
+      "lpgKg": 8.5,
+      "wasteKg": 29
+    }
+  },
+  {
+    "userId": "sample-user-04",
+    "month": "2026-02",
+    "inputs": {
+      "kwh": 162,
+      "diet": "meat_heavy",
+      "km": {
+        "car": 370,
+        "bike": 15,
+        "bus": 60,
+        "rail": 5,
+        "flight": 0
+      },
+      "lpgKg": 7,
+      "wasteKg": 28
+    }
+  },
+  {
+    "userId": "sample-user-04",
+    "month": "2026-03",
+    "inputs": {
+      "kwh": 216,
+      "diet": "meat_heavy",
+      "km": {
+        "car": 415,
+        "bike": 15,
+        "bus": 60,
+        "rail": 5,
+        "flight": 0
+      },
+      "lpgKg": 7.4,
+      "wasteKg": 30
+    }
+  },
+  {
+    "userId": "sample-user-04",
+    "month": "2026-04",
+    "inputs": {
+      "kwh": 263,
+      "diet": "meat_heavy",
+      "km": {
+        "car": 375,
+        "bike": 10,
+        "bus": 55,
+        "rail": 5,
+        "flight": 0
+      },
+      "lpgKg": 7,
+      "wasteKg": 27
+    }
+  },
+  {
+    "userId": "sample-user-04",
+    "month": "2026-05",
+    "inputs": {
+      "kwh": 305,
+      "diet": "meat_heavy",
+      "km": {
+        "car": 375,
+        "bike": 10,
+        "bus": 60,
+        "rail": 5,
+        "flight": 0
+      },
+      "lpgKg": 8.6,
+      "wasteKg": 27
+    }
+  },
+  {
+    "userId": "sample-user-04",
+    "month": "2026-06",
+    "inputs": {
+      "kwh": 244,
+      "diet": "meat_heavy",
+      "km": {
+        "car": 315,
+        "bike": 10,
+        "bus": 50,
+        "rail": 5,
+        "flight": 0
+      },
+      "lpgKg": 7.2,
+      "wasteKg": 29
+    }
+  },
+  {
+    "userId": "sample-user-04",
+    "month": "2026-07",
+    "inputs": {
+      "kwh": 193,
+      "diet": "mixed",
+      "km": {
+        "car": 375,
+        "bike": 10,
+        "bus": 60,
+        "rail": 5,
+        "flight": 0
+      },
+      "lpgKg": 8.2,
+      "wasteKg": 29
+    }
+  },
+  {
+    "userId": "sample-user-04",
+    "month": "2026-09",
+    "inputs": {
+      "kwh": 191,
+      "diet": "mixed",
+      "km": {
+        "car": 350,
+        "bike": 15,
+        "bus": 60,
+        "rail": 5,
+        "flight": 0
+      },
+      "lpgKg": 7.1,
+      "wasteKg": 25
+    }
+  },
+  {
+    "userId": "sample-user-04",
+    "month": "2026-10",
+    "inputs": {
+      "kwh": 161,
+      "diet": "mixed",
+      "km": {
+        "car": 310,
+        "bike": 10,
+        "bus": 65,
+        "rail": 5,
+        "flight": 0
+      },
+      "lpgKg": 7.6,
+      "wasteKg": 22
+    }
+  },
+  {
+    "userId": "sample-user-04",
+    "month": "2026-11",
+    "inputs": {
+      "kwh": 151,
+      "diet": "mixed",
+      "km": {
+        "car": 280,
+        "bike": 15,
+        "bus": 55,
+        "rail": 5,
+        "flight": 0
+      },
+      "lpgKg": 8,
+      "wasteKg": 26
+    }
+  },
+  {
+    "userId": "sample-user-05",
+    "month": "2025-12",
+    "inputs": {
+      "kwh": 117,
+      "diet": "vegetarian",
+      "km": {
+        "car": 485,
+        "bike": 105,
+        "bus": 45,
+        "rail": 135,
+        "flight": 0
+      },
+      "lpgKg": 6,
+      "wasteKg": 19
+    }
+  },
+  {
+    "userId": "sample-user-05",
+    "month": "2026-01",
+    "inputs": {
+      "kwh": 140,
+      "diet": "vegetarian",
+      "km": {
+        "car": 510,
+        "bike": 110,
+        "bus": 45,
+        "rail": 140,
+        "flight": 0
+      },
+      "lpgKg": 5.8,
+      "wasteKg": 15
+    }
+  },
+  {
+    "userId": "sample-user-05",
+    "month": "2026-02",
+    "inputs": {
+      "kwh": 127,
+      "diet": "vegetarian",
+      "km": {
+        "car": 485,
+        "bike": 110,
+        "bus": 45,
+        "rail": 140,
+        "flight": 0
+      },
+      "lpgKg": 6.6,
+      "wasteKg": 19
+    }
+  },
+  {
+    "userId": "sample-user-05",
+    "month": "2026-03",
+    "inputs": {
+      "kwh": 154,
+      "diet": "vegetarian",
+      "km": {
+        "car": 470,
+        "bike": 95,
+        "bus": 45,
+        "rail": 160,
+        "flight": 0
+      },
+      "lpgKg": 6,
+      "wasteKg": 19
+    }
+  },
+  {
+    "userId": "sample-user-05",
+    "month": "2026-05",
+    "inputs": {
+      "kwh": 213,
+      "diet": "vegetarian",
+      "km": {
+        "car": 425,
+        "bike": 90,
+        "bus": 50,
+        "rail": 145,
+        "flight": 0
+      },
+      "lpgKg": 6.3,
+      "wasteKg": 17
+    }
+  },
+  {
+    "userId": "sample-user-05",
+    "month": "2026-06",
+    "inputs": {
+      "kwh": 205,
+      "diet": "vegetarian",
+      "km": {
+        "car": 425,
+        "bike": 95,
+        "bus": 50,
+        "rail": 130,
+        "flight": 0
+      },
+      "lpgKg": 5.5,
+      "wasteKg": 16
+    }
+  },
+  {
+    "userId": "sample-user-05",
+    "month": "2026-07",
+    "inputs": {
+      "kwh": 197,
+      "diet": "vegetarian",
+      "km": {
+        "car": 460,
+        "bike": 105,
+        "bus": 55,
+        "rail": 150,
+        "flight": 0
+      },
+      "lpgKg": 5.9,
+      "wasteKg": 19
+    }
+  },
+  {
+    "userId": "sample-user-05",
+    "month": "2026-08",
+    "inputs": {
+      "kwh": 166,
+      "diet": "vegetarian",
+      "km": {
+        "car": 465,
+        "bike": 100,
+        "bus": 50,
+        "rail": 130,
+        "flight": 0
+      },
+      "lpgKg": 6.4,
+      "wasteKg": 17
+    }
+  },
+  {
+    "userId": "sample-user-05",
+    "month": "2026-09",
+    "inputs": {
+      "kwh": 152,
+      "diet": "vegetarian",
+      "km": {
+        "car": 505,
+        "bike": 95,
+        "bus": 45,
+        "rail": 155,
+        "flight": 0
+      },
+      "lpgKg": 5.9,
+      "wasteKg": 17
+    }
+  },
+  {
+    "userId": "sample-user-05",
+    "month": "2026-10",
+    "inputs": {
+      "kwh": 170,
+      "diet": "vegetarian",
+      "km": {
+        "car": 430,
+        "bike": 100,
+        "bus": 50,
+        "rail": 145,
+        "flight": 0
+      },
+      "lpgKg": 6.6,
+      "wasteKg": 17
+    }
+  },
+  {
+    "userId": "sample-user-05",
+    "month": "2026-11",
+    "inputs": {
+      "kwh": 128,
+      "diet": "vegetarian",
+      "km": {
+        "car": 480,
+        "bike": 105,
+        "bus": 50,
+        "rail": 135,
+        "flight": 0
+      },
+      "lpgKg": 5.2,
+      "wasteKg": 19
+    }
+  },
+  {
+    "userId": "sample-user-06",
+    "month": "2026-03",
+    "inputs": {
+      "kwh": 149,
+      "diet": "vegetarian",
+      "km": {
+        "car": 50,
+        "bike": 290,
+        "bus": 25,
+        "rail": 20,
+        "flight": 0
+      },
+      "lpgKg": 3.4,
+      "wasteKg": 12
+    }
+  },
+  {
+    "userId": "sample-user-06",
+    "month": "2026-04",
+    "inputs": {
+      "kwh": 209,
+      "diet": "vegetarian",
+      "km": {
+        "car": 45,
+        "bike": 295,
+        "bus": 25,
+        "rail": 20,
+        "flight": 1150
+      },
+      "lpgKg": 3.5,
+      "wasteKg": 12
+    }
+  },
+  {
+    "userId": "sample-user-06",
+    "month": "2026-05",
+    "inputs": {
+      "kwh": 244,
+      "diet": "vegetarian",
+      "km": {
+        "car": 50,
+        "bike": 290,
+        "bus": 25,
+        "rail": 20,
+        "flight": 0
+      },
+      "lpgKg": 3.2,
+      "wasteKg": 11
+    }
+  },
+  {
+    "userId": "sample-user-06",
+    "month": "2026-06",
+    "inputs": {
+      "kwh": 177,
+      "diet": "vegetarian",
+      "km": {
+        "car": 45,
+        "bike": 290,
+        "bus": 25,
+        "rail": 20,
+        "flight": 0
+      },
+      "lpgKg": 3.5,
+      "wasteKg": 14
+    }
+  },
+  {
+    "userId": "sample-user-06",
+    "month": "2026-07",
+    "inputs": {
+      "kwh": 185,
+      "diet": "vegetarian",
+      "km": {
+        "car": 45,
+        "bike": 295,
+        "bus": 25,
+        "rail": 20,
+        "flight": 0
+      },
+      "lpgKg": 3.3,
+      "wasteKg": 11
+    }
+  },
+  {
+    "userId": "sample-user-06",
+    "month": "2026-08",
+    "inputs": {
+      "kwh": 165,
+      "diet": "vegetarian",
+      "km": {
+        "car": 45,
+        "bike": 345,
+        "bus": 30,
+        "rail": 20,
+        "flight": 0
+      },
+      "lpgKg": 3.8,
+      "wasteKg": 11
+    }
+  },
+  {
+    "userId": "sample-user-06",
+    "month": "2026-09",
+    "inputs": {
+      "kwh": 150,
+      "diet": "vegetarian",
+      "km": {
+        "car": 50,
+        "bike": 280,
+        "bus": 25,
+        "rail": 15,
+        "flight": 0
+      },
+      "lpgKg": 3.1,
+      "wasteKg": 13
+    }
+  },
+  {
+    "userId": "sample-user-06",
+    "month": "2026-10",
+    "inputs": {
+      "kwh": 160,
+      "diet": "vegetarian",
+      "km": {
+        "car": 50,
+        "bike": 325,
+        "bus": 25,
+        "rail": 20,
+        "flight": 0
+      },
+      "lpgKg": 3.8,
+      "wasteKg": 13
+    }
+  },
+  {
+    "userId": "sample-user-06",
+    "month": "2026-11",
+    "inputs": {
+      "kwh": 119,
+      "diet": "vegetarian",
+      "km": {
+        "car": 40,
+        "bike": 305,
+        "bus": 25,
+        "rail": 20,
+        "flight": 0
+      },
+      "lpgKg": 3.2,
+      "wasteKg": 13
+    }
+  },
+  {
+    "userId": "sample-user-07",
+    "month": "2026-05",
+    "inputs": {
+      "kwh": 188,
+      "diet": "vegetarian",
+      "km": {
+        "car": 180,
+        "bike": 60,
+        "bus": 95,
+        "rail": 225,
+        "flight": 0
+      },
+      "lpgKg": 5.3,
+      "wasteKg": 12
+    }
+  },
+  {
+    "userId": "sample-user-07",
+    "month": "2026-06",
+    "inputs": {
+      "kwh": 170,
+      "diet": "vegetarian",
+      "km": {
+        "car": 170,
+        "bike": 50,
+        "bus": 105,
+        "rail": 240,
+        "flight": 0
+      },
+      "lpgKg": 5.1,
+      "wasteKg": 10
+    }
+  },
+  {
+    "userId": "sample-user-07",
+    "month": "2026-07",
+    "inputs": {
+      "kwh": 159,
+      "diet": "vegetarian",
+      "km": {
+        "car": 140,
+        "bike": 55,
+        "bus": 105,
+        "rail": 235,
+        "flight": 0
+      },
+      "lpgKg": 5.1,
+      "wasteKg": 10
+    }
+  },
+  {
+    "userId": "sample-user-07",
+    "month": "2026-08",
+    "inputs": {
+      "kwh": 135,
+      "diet": "vegetarian",
+      "km": {
+        "car": 145,
+        "bike": 55,
+        "bus": 125,
+        "rail": 245,
+        "flight": 0
+      },
+      "lpgKg": 4.7,
+      "wasteKg": 11
+    }
+  },
+  {
+    "userId": "sample-user-07",
+    "month": "2026-10",
+    "inputs": {
+      "kwh": 133,
+      "diet": "vegetarian",
+      "km": {
+        "car": 150,
+        "bike": 50,
+        "bus": 125,
+        "rail": 280,
+        "flight": 1850
+      },
+      "lpgKg": 4.8,
+      "wasteKg": 9
+    }
+  },
+  {
+    "userId": "sample-user-07",
+    "month": "2026-11",
+    "inputs": {
+      "kwh": 94,
+      "diet": "vegetarian",
+      "km": {
+        "car": 125,
+        "bike": 55,
+        "bus": 120,
+        "rail": 235,
+        "flight": 0
+      },
+      "lpgKg": 4.4,
+      "wasteKg": 8
+    }
+  },
+  {
+    "userId": "sample-user-08",
+    "month": "2026-01",
+    "inputs": {
+      "kwh": 202,
+      "diet": "vegetarian",
+      "km": {
+        "car": 970,
+        "bike": 60,
+        "bus": 15,
+        "rail": 80,
+        "flight": 0
+      },
+      "lpgKg": 6.9,
+      "wasteKg": 29
+    }
+  },
+  {
+    "userId": "sample-user-08",
+    "month": "2026-02",
+    "inputs": {
+      "kwh": 224,
+      "diet": "vegetarian",
+      "km": {
+        "car": 960,
+        "bike": 65,
+        "bus": 15,
+        "rail": 75,
+        "flight": 0
+      },
+      "lpgKg": 7.6,
+      "wasteKg": 26
+    }
+  },
+  {
+    "userId": "sample-user-08",
+    "month": "2026-03",
+    "inputs": {
+      "kwh": 264,
+      "diet": "vegetarian",
+      "km": {
+        "car": 1000,
+        "bike": 55,
+        "bus": 20,
+        "rail": 80,
+        "flight": 0
+      },
+      "lpgKg": 6.9,
+      "wasteKg": 29
+    }
+  },
+  {
+    "userId": "sample-user-08",
+    "month": "2026-04",
+    "inputs": {
+      "kwh": 337,
+      "diet": "vegetarian",
+      "km": {
+        "car": 915,
+        "bike": 60,
+        "bus": 15,
+        "rail": 70,
+        "flight": 0
+      },
+      "lpgKg": 6.5,
+      "wasteKg": 31
+    }
+  },
+  {
+    "userId": "sample-user-08",
+    "month": "2026-07",
+    "inputs": {
+      "kwh": 267,
+      "diet": "vegetarian",
+      "km": {
+        "car": 930,
+        "bike": 60,
+        "bus": 15,
+        "rail": 65,
+        "flight": 0
+      },
+      "lpgKg": 6.4,
+      "wasteKg": 25
+    }
+  },
+  {
+    "userId": "sample-user-08",
+    "month": "2026-08",
+    "inputs": {
+      "kwh": 284,
+      "diet": "vegetarian",
+      "km": {
+        "car": 845,
+        "bike": 60,
+        "bus": 15,
+        "rail": 75,
+        "flight": 1550
+      },
+      "lpgKg": 6.8,
+      "wasteKg": 30
+    }
+  },
+  {
+    "userId": "sample-user-08",
+    "month": "2026-09",
+    "inputs": {
+      "kwh": 314,
+      "diet": "vegetarian",
+      "km": {
+        "car": 1005,
+        "bike": 60,
+        "bus": 15,
+        "rail": 80,
+        "flight": 0
+      },
+      "lpgKg": 7.2,
+      "wasteKg": 26
+    }
+  },
+  {
+    "userId": "sample-user-08",
+    "month": "2026-10",
+    "inputs": {
+      "kwh": 295,
+      "diet": "vegetarian",
+      "km": {
+        "car": 920,
+        "bike": 55,
+        "bus": 15,
+        "rail": 70,
+        "flight": 0
+      },
+      "lpgKg": 6.9,
+      "wasteKg": 25
+    }
+  },
+  {
+    "userId": "sample-user-08",
+    "month": "2026-11",
+    "inputs": {
+      "kwh": 235,
+      "diet": "vegetarian",
+      "km": {
+        "car": 835,
+        "bike": 55,
+        "bus": 15,
+        "rail": 80,
+        "flight": 0
+      },
+      "lpgKg": 6.7,
+      "wasteKg": 30
+    }
+  },
+  {
+    "userId": "sample-user-09",
+    "month": "2026-05",
+    "inputs": {
+      "kwh": 221,
+      "diet": "vegan",
+      "km": {
+        "car": 420,
+        "bike": 55,
+        "bus": 70,
+        "rail": 195,
+        "flight": 0
+      },
+      "lpgKg": 4.1,
+      "wasteKg": 14
+    }
+  },
+  {
+    "userId": "sample-user-09",
+    "month": "2026-06",
+    "inputs": {
+      "kwh": 244,
+      "diet": "vegan",
+      "km": {
+        "car": 370,
+        "bike": 55,
+        "bus": 75,
+        "rail": 195,
+        "flight": 0
+      },
+      "lpgKg": 4.3,
+      "wasteKg": 16
+    }
+  },
+  {
+    "userId": "sample-user-09",
+    "month": "2026-07",
+    "inputs": {
+      "kwh": 171,
+      "diet": "vegan",
+      "km": {
+        "car": 415,
+        "bike": 55,
+        "bus": 80,
+        "rail": 185,
+        "flight": 750
+      },
+      "lpgKg": 4,
+      "wasteKg": 14
+    }
+  },
+  {
+    "userId": "sample-user-09",
+    "month": "2026-08",
+    "inputs": {
+      "kwh": 166,
+      "diet": "vegan",
+      "km": {
+        "car": 385,
+        "bike": 65,
+        "bus": 85,
+        "rail": 190,
+        "flight": 0
+      },
+      "lpgKg": 4.5,
+      "wasteKg": 14
+    }
+  },
+  {
+    "userId": "sample-user-09",
+    "month": "2026-09",
+    "inputs": {
+      "kwh": 185,
+      "diet": "vegan",
+      "km": {
+        "car": 380,
+        "bike": 55,
+        "bus": 70,
+        "rail": 195,
+        "flight": 0
+      },
+      "lpgKg": 4.4,
+      "wasteKg": 13
+    }
+  },
+  {
+    "userId": "sample-user-09",
+    "month": "2026-10",
+    "inputs": {
+      "kwh": 160,
+      "diet": "vegan",
+      "km": {
+        "car": 435,
+        "bike": 60,
+        "bus": 80,
+        "rail": 215,
+        "flight": 0
+      },
+      "lpgKg": 4.2,
+      "wasteKg": 15
+    }
+  },
+  {
+    "userId": "sample-user-09",
+    "month": "2026-11",
+    "inputs": {
+      "kwh": 140,
+      "diet": "vegan",
+      "km": {
+        "car": 435,
+        "bike": 65,
+        "bus": 85,
+        "rail": 180,
+        "flight": 0
+      },
+      "lpgKg": 4.7,
+      "wasteKg": 16
+    }
+  },
+  {
+    "userId": "sample-user-10",
+    "month": "2026-03",
+    "inputs": {
+      "kwh": 156,
+      "diet": "meat_heavy",
+      "km": {
+        "car": 400,
+        "bike": 65,
+        "bus": 65,
+        "rail": 305,
+        "flight": 0
+      },
+      "lpgKg": 4.6,
+      "wasteKg": 20
+    }
+  },
+  {
+    "userId": "sample-user-10",
+    "month": "2026-04",
+    "inputs": {
+      "kwh": 166,
+      "diet": "meat_heavy",
+      "km": {
+        "car": 390,
+        "bike": 70,
+        "bus": 70,
+        "rail": 260,
+        "flight": 0
+      },
+      "lpgKg": 4,
+      "wasteKg": 19
+    }
+  },
+  {
+    "userId": "sample-user-10",
+    "month": "2026-05",
+    "inputs": {
+      "kwh": 198,
+      "diet": "meat_heavy",
+      "km": {
+        "car": 365,
+        "bike": 55,
+        "bus": 75,
+        "rail": 320,
+        "flight": 0
+      },
+      "lpgKg": 4.3,
+      "wasteKg": 15
+    }
+  },
+  {
+    "userId": "sample-user-10",
+    "month": "2026-06",
+    "inputs": {
+      "kwh": 184,
+      "diet": "meat_heavy",
+      "km": {
+        "car": 360,
+        "bike": 60,
+        "bus": 65,
+        "rail": 270,
+        "flight": 0
+      },
+      "lpgKg": 4.6,
+      "wasteKg": 18
+    }
+  },
+  {
+    "userId": "sample-user-10",
+    "month": "2026-07",
+    "inputs": {
+      "kwh": 160,
+      "diet": "meat_heavy",
+      "km": {
+        "car": 320,
+        "bike": 65,
+        "bus": 80,
+        "rail": 265,
+        "flight": 700
+      },
+      "lpgKg": 4.3,
+      "wasteKg": 14
+    }
+  },
+  {
+    "userId": "sample-user-10",
+    "month": "2026-08",
+    "inputs": {
+      "kwh": 140,
+      "diet": "meat_heavy",
+      "km": {
+        "car": 325,
+        "bike": 55,
+        "bus": 70,
+        "rail": 315,
+        "flight": 0
+      },
+      "lpgKg": 4.7,
+      "wasteKg": 14
+    }
+  },
+  {
+    "userId": "sample-user-10",
+    "month": "2026-10",
+    "inputs": {
+      "kwh": 116,
+      "diet": "mixed",
+      "km": {
+        "car": 295,
+        "bike": 65,
+        "bus": 80,
+        "rail": 265,
+        "flight": 0
+      },
+      "lpgKg": 4,
+      "wasteKg": 13
+    }
+  },
+  {
+    "userId": "sample-user-10",
+    "month": "2026-11",
+    "inputs": {
+      "kwh": 91,
+      "diet": "mixed",
+      "km": {
+        "car": 275,
+        "bike": 70,
+        "bus": 80,
+        "rail": 265,
+        "flight": 0
+      },
+      "lpgKg": 4.3,
+      "wasteKg": 15
+    }
+  },
+  {
+    "userId": "sample-user-11",
+    "month": "2026-01",
+    "inputs": {
+      "kwh": 158,
+      "diet": "mixed",
+      "km": {
+        "car": 220,
+        "bike": 25,
+        "bus": 30,
+        "rail": 150,
+        "flight": 0
+      },
+      "lpgKg": 4.9,
+      "wasteKg": 11
+    }
+  },
+  {
+    "userId": "sample-user-11",
+    "month": "2026-02",
+    "inputs": {
+      "kwh": 155,
+      "diet": "mixed",
+      "km": {
+        "car": 220,
+        "bike": 20,
+        "bus": 25,
+        "rail": 160,
+        "flight": 0
+      },
+      "lpgKg": 5.4,
+      "wasteKg": 11
+    }
+  },
+  {
+    "userId": "sample-user-11",
+    "month": "2026-04",
+    "inputs": {
+      "kwh": 225,
+      "diet": "mixed",
+      "km": {
+        "car": 205,
+        "bike": 20,
+        "bus": 30,
+        "rail": 150,
+        "flight": 0
+      },
+      "lpgKg": 5.8,
+      "wasteKg": 10
+    }
+  },
+  {
+    "userId": "sample-user-11",
+    "month": "2026-05",
+    "inputs": {
+      "kwh": 235,
+      "diet": "mixed",
+      "km": {
+        "car": 175,
+        "bike": 20,
+        "bus": 30,
+        "rail": 165,
+        "flight": 1100
+      },
+      "lpgKg": 5.8,
+      "wasteKg": 8
+    }
+  },
+  {
+    "userId": "sample-user-11",
+    "month": "2026-06",
+    "inputs": {
+      "kwh": 205,
+      "diet": "mixed",
+      "km": {
+        "car": 165,
+        "bike": 20,
+        "bus": 30,
+        "rail": 145,
+        "flight": 1800
+      },
+      "lpgKg": 5.6,
+      "wasteKg": 9
+    }
+  },
+  {
+    "userId": "sample-user-11",
+    "month": "2026-07",
+    "inputs": {
+      "kwh": 181,
+      "diet": "mixed",
+      "km": {
+        "car": 195,
+        "bike": 20,
+        "bus": 30,
+        "rail": 150,
+        "flight": 0
+      },
+      "lpgKg": 6.1,
+      "wasteKg": 9
+    }
+  },
+  {
+    "userId": "sample-user-11",
+    "month": "2026-08",
+    "inputs": {
+      "kwh": 171,
+      "diet": "mixed",
+      "km": {
+        "car": 180,
+        "bike": 20,
+        "bus": 30,
+        "rail": 135,
+        "flight": 0
+      },
+      "lpgKg": 5.6,
+      "wasteKg": 9
+    }
+  },
+  {
+    "userId": "sample-user-11",
+    "month": "2026-09",
+    "inputs": {
+      "kwh": 168,
+      "diet": "mixed",
+      "km": {
+        "car": 160,
+        "bike": 25,
+        "bus": 30,
+        "rail": 165,
+        "flight": 600
+      },
+      "lpgKg": 5,
+      "wasteKg": 8
+    }
+  },
+  {
+    "userId": "sample-user-11",
+    "month": "2026-10",
+    "inputs": {
+      "kwh": 152,
+      "diet": "mixed",
+      "km": {
+        "car": 180,
+        "bike": 20,
+        "bus": 30,
+        "rail": 135,
+        "flight": 0
+      },
+      "lpgKg": 5.6,
+      "wasteKg": 9
+    }
+  },
+  {
+    "userId": "sample-user-11",
+    "month": "2026-11",
+    "inputs": {
+      "kwh": 114,
+      "diet": "mixed",
+      "km": {
+        "car": 160,
+        "bike": 25,
+        "bus": 30,
+        "rail": 165,
+        "flight": 0
+      },
+      "lpgKg": 6.1,
+      "wasteKg": 7
+    }
+  },
+  {
+    "userId": "sample-user-12",
+    "month": "2026-05",
+    "inputs": {
+      "kwh": 323,
+      "diet": "mixed",
+      "km": {
+        "car": 430,
+        "bike": 30,
+        "bus": 10,
+        "rail": 170,
+        "flight": 0
+      },
+      "lpgKg": 4,
+      "wasteKg": 15
+    }
+  },
+  {
+    "userId": "sample-user-12",
+    "month": "2026-06",
+    "inputs": {
+      "kwh": 284,
+      "diet": "mixed",
+      "km": {
+        "car": 480,
+        "bike": 35,
+        "bus": 10,
+        "rail": 160,
+        "flight": 0
+      },
+      "lpgKg": 4.1,
+      "wasteKg": 17
+    }
+  },
+  {
+    "userId": "sample-user-12",
+    "month": "2026-07",
+    "inputs": {
+      "kwh": 201,
+      "diet": "mixed",
+      "km": {
+        "car": 425,
+        "bike": 30,
+        "bus": 10,
+        "rail": 160,
+        "flight": 1850
+      },
+      "lpgKg": 3.4,
+      "wasteKg": 15
+    }
+  },
+  {
+    "userId": "sample-user-12",
+    "month": "2026-08",
+    "inputs": {
+      "kwh": 207,
+      "diet": "mixed",
+      "km": {
+        "car": 395,
+        "bike": 35,
+        "bus": 10,
+        "rail": 180,
+        "flight": 0
+      },
+      "lpgKg": 3.9,
+      "wasteKg": 13
+    }
+  },
+  {
+    "userId": "sample-user-12",
+    "month": "2026-09",
+    "inputs": {
+      "kwh": 191,
+      "diet": "mixed",
+      "km": {
+        "car": 385,
+        "bike": 35,
+        "bus": 10,
+        "rail": 165,
+        "flight": 0
+      },
+      "lpgKg": 3.7,
+      "wasteKg": 16
+    }
+  },
+  {
+    "userId": "sample-user-12",
+    "month": "2026-10",
+    "inputs": {
+      "kwh": 197,
+      "diet": "mixed",
+      "km": {
+        "car": 395,
+        "bike": 30,
+        "bus": 15,
+        "rail": 155,
+        "flight": 0
+      },
+      "lpgKg": 3.8,
+      "wasteKg": 13
+    }
+  },
+  {
+    "userId": "sample-user-12",
+    "month": "2026-11",
+    "inputs": {
+      "kwh": 160,
+      "diet": "mixed",
+      "km": {
+        "car": 405,
+        "bike": 30,
+        "bus": 10,
+        "rail": 150,
+        "flight": 950
+      },
+      "lpgKg": 3.7,
+      "wasteKg": 14
+    }
+  },
+  {
+    "userId": "sample-user-13",
+    "month": "2025-12",
+    "inputs": {
+      "kwh": 46,
+      "diet": "meat_heavy",
+      "km": {
+        "car": 35,
+        "bike": 45,
+        "bus": 110,
+        "rail": 215,
+        "flight": 0
+      },
+      "lpgKg": 3,
+      "wasteKg": 9
+    }
+  },
+  {
+    "userId": "sample-user-13",
+    "month": "2026-02",
+    "inputs": {
+      "kwh": 49,
+      "diet": "meat_heavy",
+      "km": {
+        "car": 30,
+        "bike": 50,
+        "bus": 95,
+        "rail": 180,
+        "flight": 0
+      },
+      "lpgKg": 2.5,
+      "wasteKg": 8
+    }
+  },
+  {
+    "userId": "sample-user-13",
+    "month": "2026-03",
+    "inputs": {
+      "kwh": 63,
+      "diet": "meat_heavy",
+      "km": {
+        "car": 35,
+        "bike": 45,
+        "bus": 95,
+        "rail": 190,
+        "flight": 0
+      },
+      "lpgKg": 3.1,
+      "wasteKg": 9
+    }
+  },
+  {
+    "userId": "sample-user-13",
+    "month": "2026-04",
+    "inputs": {
+      "kwh": 91,
+      "diet": "meat_heavy",
+      "km": {
+        "car": 35,
+        "bike": 45,
+        "bus": 95,
+        "rail": 180,
+        "flight": 0
+      },
+      "lpgKg": 2.6,
+      "wasteKg": 9
+    }
+  },
+  {
+    "userId": "sample-user-13",
+    "month": "2026-05",
+    "inputs": {
+      "kwh": 93,
+      "diet": "meat_heavy",
+      "km": {
+        "car": 35,
+        "bike": 50,
+        "bus": 105,
+        "rail": 185,
+        "flight": 0
+      },
+      "lpgKg": 3.1,
+      "wasteKg": 8
+    }
+  },
+  {
+    "userId": "sample-user-13",
+    "month": "2026-06",
+    "inputs": {
+      "kwh": 79,
+      "diet": "meat_heavy",
+      "km": {
+        "car": 35,
+        "bike": 50,
+        "bus": 105,
+        "rail": 180,
+        "flight": 0
+      },
+      "lpgKg": 3.1,
+      "wasteKg": 8
+    }
+  },
+  {
+    "userId": "sample-user-13",
+    "month": "2026-07",
+    "inputs": {
+      "kwh": 77,
+      "diet": "meat_heavy",
+      "km": {
+        "car": 30,
+        "bike": 45,
+        "bus": 105,
+        "rail": 180,
+        "flight": 0
+      },
+      "lpgKg": 3.1,
+      "wasteKg": 8
+    }
+  },
+  {
+    "userId": "sample-user-13",
+    "month": "2026-08",
+    "inputs": {
+      "kwh": 73,
+      "diet": "meat_heavy",
+      "km": {
+        "car": 35,
+        "bike": 55,
+        "bus": 110,
+        "rail": 215,
+        "flight": 0
+      },
+      "lpgKg": 2.5,
+      "wasteKg": 9
+    }
+  },
+  {
+    "userId": "sample-user-13",
+    "month": "2026-09",
+    "inputs": {
+      "kwh": 66,
+      "diet": "meat_heavy",
+      "km": {
+        "car": 35,
+        "bike": 55,
+        "bus": 95,
+        "rail": 175,
+        "flight": 0
+      },
+      "lpgKg": 2.8,
+      "wasteKg": 9
+    }
+  },
+  {
+    "userId": "sample-user-13",
+    "month": "2026-10",
+    "inputs": {
+      "kwh": 67,
+      "diet": "meat_heavy",
+      "km": {
+        "car": 40,
+        "bike": 55,
+        "bus": 105,
+        "rail": 190,
+        "flight": 0
+      },
+      "lpgKg": 3,
+      "wasteKg": 8
+    }
+  },
+  {
+    "userId": "sample-user-13",
+    "month": "2026-11",
+    "inputs": {
+      "kwh": 53,
+      "diet": "meat_heavy",
+      "km": {
+        "car": 35,
+        "bike": 55,
+        "bus": 115,
+        "rail": 205,
+        "flight": 0
+      },
+      "lpgKg": 3,
+      "wasteKg": 8
+    }
+  },
+  {
+    "userId": "sample-user-14",
+    "month": "2026-06",
+    "inputs": {
+      "kwh": 396,
+      "diet": "mixed",
+      "km": {
+        "car": 690,
+        "bike": 10,
+        "bus": 45,
+        "rail": 80,
+        "flight": 0
+      },
+      "lpgKg": 6.9,
+      "wasteKg": 32
+    }
+  },
+  {
+    "userId": "sample-user-14",
+    "month": "2026-07",
+    "inputs": {
+      "kwh": 344,
+      "diet": "mixed",
+      "km": {
+        "car": 670,
+        "bike": 10,
+        "bus": 40,
+        "rail": 85,
+        "flight": 0
+      },
+      "lpgKg": 6.5,
+      "wasteKg": 26
+    }
+  },
+  {
+    "userId": "sample-user-14",
+    "month": "2026-08",
+    "inputs": {
+      "kwh": 279,
+      "diet": "mixed",
+      "km": {
+        "car": 785,
+        "bike": 10,
+        "bus": 40,
+        "rail": 70,
+        "flight": 0
+      },
+      "lpgKg": 8,
+      "wasteKg": 26
+    }
+  },
+  {
+    "userId": "sample-user-14",
+    "month": "2026-09",
+    "inputs": {
+      "kwh": 275,
+      "diet": "mixed",
+      "km": {
+        "car": 620,
+        "bike": 10,
+        "bus": 45,
+        "rail": 80,
+        "flight": 0
+      },
+      "lpgKg": 7.6,
+      "wasteKg": 30
+    }
+  },
+  {
+    "userId": "sample-user-14",
+    "month": "2026-10",
+    "inputs": {
+      "kwh": 256,
+      "diet": "mixed",
+      "km": {
+        "car": 710,
+        "bike": 10,
+        "bus": 45,
+        "rail": 80,
+        "flight": 1200
+      },
+      "lpgKg": 7.1,
+      "wasteKg": 24
+    }
+  },
+  {
+    "userId": "sample-user-15",
+    "month": "2026-02",
+    "inputs": {
+      "kwh": 54,
+      "diet": "mixed",
+      "km": {
+        "car": 15,
+        "bike": 10,
+        "bus": 105,
+        "rail": 70,
+        "flight": 0
+      },
+      "lpgKg": 2.7,
+      "wasteKg": 7
+    }
+  },
+  {
+    "userId": "sample-user-15",
+    "month": "2026-05",
+    "inputs": {
+      "kwh": 88,
+      "diet": "mixed",
+      "km": {
+        "car": 10,
+        "bike": 10,
+        "bus": 115,
+        "rail": 80,
+        "flight": 0
+      },
+      "lpgKg": 3,
+      "wasteKg": 7
+    }
+  },
+  {
+    "userId": "sample-user-15",
+    "month": "2026-06",
+    "inputs": {
+      "kwh": 91,
+      "diet": "mixed",
+      "km": {
+        "car": 10,
+        "bike": 10,
+        "bus": 100,
+        "rail": 75,
+        "flight": 0
+      },
+      "lpgKg": 3,
+      "wasteKg": 7
+    }
+  },
+  {
+    "userId": "sample-user-15",
+    "month": "2026-07",
+    "inputs": {
+      "kwh": 62,
+      "diet": "mixed",
+      "km": {
+        "car": 10,
+        "bike": 10,
+        "bus": 105,
+        "rail": 70,
+        "flight": 0
+      },
+      "lpgKg": 3.4,
+      "wasteKg": 8
+    }
+  },
+  {
+    "userId": "sample-user-15",
+    "month": "2026-10",
+    "inputs": {
+      "kwh": 62,
+      "diet": "mixed",
+      "km": {
+        "car": 10,
+        "bike": 10,
+        "bus": 100,
+        "rail": 70,
+        "flight": 0
+      },
+      "lpgKg": 3.4,
+      "wasteKg": 8
+    }
+  },
+  {
+    "userId": "sample-user-15",
+    "month": "2026-11",
+    "inputs": {
+      "kwh": 60,
+      "diet": "mixed",
+      "km": {
+        "car": 10,
+        "bike": 10,
+        "bus": 100,
+        "rail": 75,
+        "flight": 0
+      },
+      "lpgKg": 3.4,
+      "wasteKg": 9
+    }
+  },
+  {
+    "userId": "sample-user-16",
+    "month": "2026-04",
+    "inputs": {
+      "kwh": 125,
+      "diet": "mixed",
+      "km": {
+        "car": 40,
+        "bike": 80,
+        "bus": 195,
+        "rail": 180,
+        "flight": 0
+      },
+      "lpgKg": 2.8,
+      "wasteKg": 9
+    }
+  },
+  {
+    "userId": "sample-user-16",
+    "month": "2026-05",
+    "inputs": {
+      "kwh": 135,
+      "diet": "mixed",
+      "km": {
+        "car": 35,
+        "bike": 70,
+        "bus": 225,
+        "rail": 185,
+        "flight": 0
+      },
+      "lpgKg": 3,
+      "wasteKg": 8
+    }
+  },
+  {
+    "userId": "sample-user-16",
+    "month": "2026-06",
+    "inputs": {
+      "kwh": 121,
+      "diet": "mixed",
+      "km": {
+        "car": 40,
+        "bike": 75,
+        "bus": 205,
+        "rail": 180,
+        "flight": 0
+      },
+      "lpgKg": 2.5,
+      "wasteKg": 8
+    }
+  },
+  {
+    "userId": "sample-user-16",
+    "month": "2026-07",
+    "inputs": {
+      "kwh": 91,
+      "diet": "mixed",
+      "km": {
+        "car": 35,
+        "bike": 75,
+        "bus": 205,
+        "rail": 180,
+        "flight": 0
+      },
+      "lpgKg": 2.7,
+      "wasteKg": 8
+    }
+  },
+  {
+    "userId": "sample-user-16",
+    "month": "2026-08",
+    "inputs": {
+      "kwh": 98,
+      "diet": "mixed",
+      "km": {
+        "car": 40,
+        "bike": 80,
+        "bus": 205,
+        "rail": 180,
+        "flight": 0
+      },
+      "lpgKg": 2.5,
+      "wasteKg": 9
+    }
+  },
+  {
+    "userId": "sample-user-16",
+    "month": "2026-09",
+    "inputs": {
+      "kwh": 88,
+      "diet": "mixed",
+      "km": {
+        "car": 35,
+        "bike": 70,
+        "bus": 220,
+        "rail": 195,
+        "flight": 0
+      },
+      "lpgKg": 3,
+      "wasteKg": 9
+    }
+  },
+  {
+    "userId": "sample-user-16",
+    "month": "2026-11",
+    "inputs": {
+      "kwh": 68,
+      "diet": "mixed",
+      "km": {
+        "car": 40,
+        "bike": 70,
+        "bus": 185,
+        "rail": 210,
+        "flight": 0
+      },
+      "lpgKg": 2.4,
+      "wasteKg": 8
+    }
+  },
+  {
+    "userId": "sample-user-17",
+    "month": "2025-12",
+    "inputs": {
+      "kwh": 80,
+      "diet": "vegetarian",
+      "km": {
+        "car": 5,
+        "bike": 535,
+        "bus": 65,
+        "rail": 60,
+        "flight": 0
+      },
+      "lpgKg": 3.5,
+      "wasteKg": 10
+    }
+  },
+  {
+    "userId": "sample-user-17",
+    "month": "2026-01",
+    "inputs": {
+      "kwh": 65,
+      "diet": "vegetarian",
+      "km": {
+        "car": 0,
+        "bike": 445,
+        "bus": 70,
+        "rail": 60,
+        "flight": 0
+      },
+      "lpgKg": 3.2,
+      "wasteKg": 10
+    }
+  },
+  {
+    "userId": "sample-user-17",
+    "month": "2026-02",
+    "inputs": {
+      "kwh": 68,
+      "diet": "vegetarian",
+      "km": {
+        "car": 0,
+        "bike": 515,
+        "bus": 65,
+        "rail": 60,
+        "flight": 0
+      },
+      "lpgKg": 3.4,
+      "wasteKg": 9
+    }
+  },
+  {
+    "userId": "sample-user-17",
+    "month": "2026-04",
+    "inputs": {
+      "kwh": 98,
+      "diet": "vegetarian",
+      "km": {
+        "car": 0,
+        "bike": 485,
+        "bus": 65,
+        "rail": 65,
+        "flight": 1150
+      },
+      "lpgKg": 3.5,
+      "wasteKg": 10
+    }
+  },
+  {
+    "userId": "sample-user-17",
+    "month": "2026-06",
+    "inputs": {
+      "kwh": 99,
+      "diet": "vegetarian",
+      "km": {
+        "car": 0,
+        "bike": 455,
+        "bus": 65,
+        "rail": 65,
+        "flight": 0
+      },
+      "lpgKg": 3.6,
+      "wasteKg": 9
+    }
+  },
+  {
+    "userId": "sample-user-17",
+    "month": "2026-07",
+    "inputs": {
+      "kwh": 90,
+      "diet": "vegetarian",
+      "km": {
+        "car": 0,
+        "bike": 540,
+        "bus": 70,
+        "rail": 60,
+        "flight": 0
+      },
+      "lpgKg": 3.8,
+      "wasteKg": 8
+    }
+  },
+  {
+    "userId": "sample-user-17",
+    "month": "2026-08",
+    "inputs": {
+      "kwh": 77,
+      "diet": "vegetarian",
+      "km": {
+        "car": 0,
+        "bike": 535,
+        "bus": 75,
+        "rail": 65,
+        "flight": 0
+      },
+      "lpgKg": 3,
+      "wasteKg": 8
+    }
+  },
+  {
+    "userId": "sample-user-17",
+    "month": "2026-09",
+    "inputs": {
+      "kwh": 82,
+      "diet": "vegetarian",
+      "km": {
+        "car": 0,
+        "bike": 455,
+        "bus": 75,
+        "rail": 60,
+        "flight": 0
+      },
+      "lpgKg": 3.7,
+      "wasteKg": 8
+    }
+  },
+  {
+    "userId": "sample-user-17",
+    "month": "2026-10",
+    "inputs": {
+      "kwh": 67,
+      "diet": "vegetarian",
+      "km": {
+        "car": 0,
+        "bike": 495,
+        "bus": 85,
+        "rail": 65,
+        "flight": 0
+      },
+      "lpgKg": 3.4,
+      "wasteKg": 7
+    }
+  },
+  {
+    "userId": "sample-user-17",
+    "month": "2026-11",
+    "inputs": {
+      "kwh": 53,
+      "diet": "vegetarian",
+      "km": {
+        "car": 0,
+        "bike": 535,
+        "bus": 85,
+        "rail": 65,
+        "flight": 0
+      },
+      "lpgKg": 3.3,
+      "wasteKg": 8
+    }
+  },
+  {
+    "userId": "sample-user-18",
+    "month": "2025-12",
+    "inputs": {
+      "kwh": 112,
+      "diet": "mixed",
+      "km": {
+        "car": 265,
+        "bike": 35,
+        "bus": 15,
+        "rail": 390,
+        "flight": 0
+      },
+      "lpgKg": 6,
+      "wasteKg": 12
+    }
+  },
+  {
+    "userId": "sample-user-18",
+    "month": "2026-01",
+    "inputs": {
+      "kwh": 99,
+      "diet": "mixed",
+      "km": {
+        "car": 245,
+        "bike": 40,
+        "bus": 15,
+        "rail": 415,
+        "flight": 900
+      },
+      "lpgKg": 4.9,
+      "wasteKg": 11
+    }
+  },
+  {
+    "userId": "sample-user-18",
+    "month": "2026-02",
+    "inputs": {
+      "kwh": 110,
+      "diet": "mixed",
+      "km": {
+        "car": 280,
+        "bike": 35,
+        "bus": 15,
+        "rail": 415,
+        "flight": 0
+      },
+      "lpgKg": 5.4,
+      "wasteKg": 11
+    }
+  },
+  {
+    "userId": "sample-user-18",
+    "month": "2026-03",
+    "inputs": {
+      "kwh": 113,
+      "diet": "mixed",
+      "km": {
+        "car": 245,
+        "bike": 45,
+        "bus": 15,
+        "rail": 355,
+        "flight": 0
+      },
+      "lpgKg": 5.2,
+      "wasteKg": 11
+    }
+  },
+  {
+    "userId": "sample-user-18",
+    "month": "2026-04",
+    "inputs": {
+      "kwh": 161,
+      "diet": "mixed",
+      "km": {
+        "car": 265,
+        "bike": 35,
+        "bus": 15,
+        "rail": 430,
+        "flight": 0
+      },
+      "lpgKg": 4.8,
+      "wasteKg": 11
+    }
+  },
+  {
+    "userId": "sample-user-18",
+    "month": "2026-06",
+    "inputs": {
+      "kwh": 135,
+      "diet": "mixed",
+      "km": {
+        "car": 225,
+        "bike": 40,
+        "bus": 15,
+        "rail": 345,
+        "flight": 0
+      },
+      "lpgKg": 5.1,
+      "wasteKg": 9
+    }
+  },
+  {
+    "userId": "sample-user-18",
+    "month": "2026-07",
+    "inputs": {
+      "kwh": 107,
+      "diet": "mixed",
+      "km": {
+        "car": 230,
+        "bike": 40,
+        "bus": 15,
+        "rail": 380,
+        "flight": 0
+      },
+      "lpgKg": 5.2,
+      "wasteKg": 10
+    }
+  },
+  {
+    "userId": "sample-user-18",
+    "month": "2026-08",
+    "inputs": {
+      "kwh": 98,
+      "diet": "mixed",
+      "km": {
+        "car": 220,
+        "bike": 35,
+        "bus": 20,
+        "rail": 400,
+        "flight": 0
+      },
+      "lpgKg": 4.8,
+      "wasteKg": 9
+    }
+  },
+  {
+    "userId": "sample-user-18",
+    "month": "2026-09",
+    "inputs": {
+      "kwh": 112,
+      "diet": "mixed",
+      "km": {
+        "car": 190,
+        "bike": 40,
+        "bus": 15,
+        "rail": 355,
+        "flight": 0
+      },
+      "lpgKg": 5.3,
+      "wasteKg": 8
+    }
+  },
+  {
+    "userId": "sample-user-18",
+    "month": "2026-10",
+    "inputs": {
+      "kwh": 104,
+      "diet": "mixed",
+      "km": {
+        "car": 225,
+        "bike": 35,
+        "bus": 20,
+        "rail": 355,
+        "flight": 0
+      },
+      "lpgKg": 6,
+      "wasteKg": 8
+    }
+  },
+  {
+    "userId": "sample-user-18",
+    "month": "2026-11",
+    "inputs": {
+      "kwh": 78,
+      "diet": "mixed",
+      "km": {
+        "car": 190,
+        "bike": 35,
+        "bus": 15,
+        "rail": 370,
+        "flight": 0
+      },
+      "lpgKg": 5.9,
+      "wasteKg": 8
+    }
+  },
+  {
+    "userId": "sample-user-19",
+    "month": "2026-01",
+    "inputs": {
+      "kwh": 85,
+      "diet": "mixed",
+      "km": {
+        "car": 20,
+        "bike": 20,
+        "bus": 215,
+        "rail": 95,
+        "flight": 0
+      },
+      "lpgKg": 2.6,
+      "wasteKg": 6
+    }
+  },
+  {
+    "userId": "sample-user-19",
+    "month": "2026-02",
+    "inputs": {
+      "kwh": 83,
+      "diet": "mixed",
+      "km": {
+        "car": 20,
+        "bike": 20,
+        "bus": 195,
+        "rail": 80,
+        "flight": 0
+      },
+      "lpgKg": 2.4,
+      "wasteKg": 7
+    }
+  },
+  {
+    "userId": "sample-user-19",
+    "month": "2026-03",
+    "inputs": {
+      "kwh": 88,
+      "diet": "mixed",
+      "km": {
+        "car": 15,
+        "bike": 20,
+        "bus": 225,
+        "rail": 75,
+        "flight": 0
+      },
+      "lpgKg": 2.5,
+      "wasteKg": 6
+    }
+  },
+  {
+    "userId": "sample-user-19",
+    "month": "2026-04",
+    "inputs": {
+      "kwh": 106,
+      "diet": "mixed",
+      "km": {
+        "car": 15,
+        "bike": 20,
+        "bus": 230,
+        "rail": 80,
+        "flight": 0
+      },
+      "lpgKg": 2.2,
+      "wasteKg": 6
+    }
+  },
+  {
+    "userId": "sample-user-19",
+    "month": "2026-05",
+    "inputs": {
+      "kwh": 135,
+      "diet": "mixed",
+      "km": {
+        "car": 20,
+        "bike": 20,
+        "bus": 215,
+        "rail": 85,
+        "flight": 0
+      },
+      "lpgKg": 2.3,
+      "wasteKg": 7
+    }
+  },
+  {
+    "userId": "sample-user-19",
+    "month": "2026-06",
+    "inputs": {
+      "kwh": 99,
+      "diet": "mixed",
+      "km": {
+        "car": 20,
+        "bike": 20,
+        "bus": 215,
+        "rail": 85,
+        "flight": 0
+      },
+      "lpgKg": 2.3,
+      "wasteKg": 7
+    }
+  },
+  {
+    "userId": "sample-user-19",
+    "month": "2026-07",
+    "inputs": {
+      "kwh": 92,
+      "diet": "mixed",
+      "km": {
+        "car": 15,
+        "bike": 20,
+        "bus": 245,
+        "rail": 80,
+        "flight": 0
+      },
+      "lpgKg": 2.4,
+      "wasteKg": 6
+    }
+  },
+  {
+    "userId": "sample-user-19",
+    "month": "2026-08",
+    "inputs": {
+      "kwh": 85,
+      "diet": "mixed",
+      "km": {
+        "car": 15,
+        "bike": 20,
+        "bus": 220,
+        "rail": 80,
+        "flight": 0
+      },
+      "lpgKg": 2.2,
+      "wasteKg": 6
+    }
+  },
+  {
+    "userId": "sample-user-19",
+    "month": "2026-09",
+    "inputs": {
+      "kwh": 87,
+      "diet": "mixed",
+      "km": {
+        "car": 15,
+        "bike": 20,
+        "bus": 260,
+        "rail": 85,
+        "flight": 0
+      },
+      "lpgKg": 2.4,
+      "wasteKg": 5
+    }
+  },
+  {
+    "userId": "sample-user-19",
+    "month": "2026-10",
+    "inputs": {
+      "kwh": 75,
+      "diet": "mixed",
+      "km": {
+        "car": 15,
+        "bike": 20,
+        "bus": 225,
+        "rail": 80,
+        "flight": 0
+      },
+      "lpgKg": 2.4,
+      "wasteKg": 5
+    }
+  },
+  {
+    "userId": "sample-user-19",
+    "month": "2026-11",
+    "inputs": {
+      "kwh": 64,
+      "diet": "mixed",
+      "km": {
+        "car": 15,
+        "bike": 20,
+        "bus": 240,
+        "rail": 80,
+        "flight": 0
+      },
+      "lpgKg": 2.6,
+      "wasteKg": 5
+    }
+  },
+  {
+    "userId": "sample-user-20",
+    "month": "2025-12",
+    "inputs": {
+      "kwh": 89,
+      "diet": "vegan",
+      "km": {
+        "car": 270,
+        "bike": 80,
+        "bus": 60,
+        "rail": 230,
+        "flight": 0
+      },
+      "lpgKg": 4.2,
+      "wasteKg": 17
+    }
+  },
+  {
+    "userId": "sample-user-20",
+    "month": "2026-01",
+    "inputs": {
+      "kwh": 96,
+      "diet": "vegan",
+      "km": {
+        "car": 275,
+        "bike": 90,
+        "bus": 65,
+        "rail": 205,
+        "flight": 1100
+      },
+      "lpgKg": 4.4,
+      "wasteKg": 17
+    }
+  },
+  {
+    "userId": "sample-user-20",
+    "month": "2026-02",
+    "inputs": {
+      "kwh": 110,
+      "diet": "vegan",
+      "km": {
+        "car": 240,
+        "bike": 75,
+        "bus": 55,
+        "rail": 235,
+        "flight": 1800
+      },
+      "lpgKg": 3.9,
+      "wasteKg": 16
+    }
+  },
+  {
+    "userId": "sample-user-20",
+    "month": "2026-04",
+    "inputs": {
+      "kwh": 182,
+      "diet": "vegan",
+      "km": {
+        "car": 260,
+        "bike": 75,
+        "bus": 60,
+        "rail": 205,
+        "flight": 0
+      },
+      "lpgKg": 4.2,
+      "wasteKg": 16
+    }
+  },
+  {
+    "userId": "sample-user-20",
+    "month": "2026-06",
+    "inputs": {
+      "kwh": 179,
+      "diet": "vegan",
+      "km": {
+        "car": 230,
+        "bike": 95,
+        "bus": 65,
+        "rail": 200,
+        "flight": 0
+      },
+      "lpgKg": 4.7,
+      "wasteKg": 15
+    }
+  },
+  {
+    "userId": "sample-user-20",
+    "month": "2026-07",
+    "inputs": {
+      "kwh": 149,
+      "diet": "vegan",
+      "km": {
+        "car": 265,
+        "bike": 80,
+        "bus": 60,
+        "rail": 210,
+        "flight": 0
+      },
+      "lpgKg": 4,
+      "wasteKg": 15
+    }
+  },
+  {
+    "userId": "sample-user-20",
+    "month": "2026-08",
+    "inputs": {
+      "kwh": 119,
+      "diet": "vegan",
+      "km": {
+        "car": 260,
+        "bike": 90,
+        "bus": 55,
+        "rail": 215,
+        "flight": 0
+      },
+      "lpgKg": 4.1,
+      "wasteKg": 18
+    }
+  },
+  {
+    "userId": "sample-user-20",
+    "month": "2026-09",
+    "inputs": {
+      "kwh": 115,
+      "diet": "vegan",
+      "km": {
+        "car": 265,
+        "bike": 95,
+        "bus": 70,
+        "rail": 220,
+        "flight": 0
+      },
+      "lpgKg": 4.2,
+      "wasteKg": 18
+    }
+  },
+  {
+    "userId": "sample-user-20",
+    "month": "2026-10",
+    "inputs": {
+      "kwh": 121,
+      "diet": "vegan",
+      "km": {
+        "car": 275,
+        "bike": 90,
+        "bus": 60,
+        "rail": 225,
+        "flight": 1400
+      },
+      "lpgKg": 4.2,
+      "wasteKg": 16
+    }
+  },
+  {
+    "userId": "sample-user-20",
+    "month": "2026-11",
+    "inputs": {
+      "kwh": 101,
+      "diet": "vegan",
+      "km": {
+        "car": 260,
+        "bike": 95,
+        "bus": 60,
+        "rail": 190,
+        "flight": 0
+      },
+      "lpgKg": 4.9,
+      "wasteKg": 16
+    }
+  },
+  {
+    "userId": "sample-user-21",
+    "month": "2026-01",
+    "inputs": {
+      "kwh": 250,
+      "diet": "mixed",
+      "km": {
+        "car": 895,
+        "bike": 5,
+        "bus": 55,
+        "rail": 50,
+        "flight": 0
+      },
+      "lpgKg": 8.2,
+      "wasteKg": 22
+    }
+  },
+  {
+    "userId": "sample-user-21",
+    "month": "2026-02",
+    "inputs": {
+      "kwh": 270,
+      "diet": "mixed",
+      "km": {
+        "car": 950,
+        "bike": 5,
+        "bus": 60,
+        "rail": 45,
+        "flight": 2000
+      },
+      "lpgKg": 7,
+      "wasteKg": 18
+    }
+  },
+  {
+    "userId": "sample-user-21",
+    "month": "2026-03",
+    "inputs": {
+      "kwh": 311,
+      "diet": "mixed",
+      "km": {
+        "car": 875,
+        "bike": 5,
+        "bus": 50,
+        "rail": 55,
+        "flight": 0
+      },
+      "lpgKg": 8.2,
+      "wasteKg": 19
+    }
+  },
+  {
+    "userId": "sample-user-21",
+    "month": "2026-04",
+    "inputs": {
+      "kwh": 363,
+      "diet": "mixed",
+      "km": {
+        "car": 765,
+        "bike": 5,
+        "bus": 60,
+        "rail": 50,
+        "flight": 0
+      },
+      "lpgKg": 6.8,
+      "wasteKg": 20
+    }
+  },
+  {
+    "userId": "sample-user-21",
+    "month": "2026-05",
+    "inputs": {
+      "kwh": 438,
+      "diet": "mixed",
+      "km": {
+        "car": 985,
+        "bike": 5,
+        "bus": 50,
+        "rail": 50,
+        "flight": 0
+      },
+      "lpgKg": 7.4,
+      "wasteKg": 23
+    }
+  },
+  {
+    "userId": "sample-user-21",
+    "month": "2026-06",
+    "inputs": {
+      "kwh": 394,
+      "diet": "mixed",
+      "km": {
+        "car": 890,
+        "bike": 5,
+        "bus": 55,
+        "rail": 60,
+        "flight": 0
+      },
+      "lpgKg": 6.7,
+      "wasteKg": 20
+    }
+  },
+  {
+    "userId": "sample-user-21",
+    "month": "2026-07",
+    "inputs": {
+      "kwh": 313,
+      "diet": "mixed",
+      "km": {
+        "car": 775,
+        "bike": 5,
+        "bus": 55,
+        "rail": 55,
+        "flight": 0
+      },
+      "lpgKg": 6.9,
+      "wasteKg": 23
+    }
+  },
+  {
+    "userId": "sample-user-21",
+    "month": "2026-08",
+    "inputs": {
+      "kwh": 331,
+      "diet": "mixed",
+      "km": {
+        "car": 935,
+        "bike": 5,
+        "bus": 55,
+        "rail": 55,
+        "flight": 0
+      },
+      "lpgKg": 8.3,
+      "wasteKg": 22
+    }
+  },
+  {
+    "userId": "sample-user-21",
+    "month": "2026-09",
+    "inputs": {
+      "kwh": 336,
+      "diet": "mixed",
+      "km": {
+        "car": 830,
+        "bike": 5,
+        "bus": 50,
+        "rail": 60,
+        "flight": 0
+      },
+      "lpgKg": 8.5,
+      "wasteKg": 18
+    }
+  },
+  {
+    "userId": "sample-user-21",
+    "month": "2026-10",
+    "inputs": {
+      "kwh": 310,
+      "diet": "mixed",
+      "km": {
+        "car": 920,
+        "bike": 5,
+        "bus": 60,
+        "rail": 60,
+        "flight": 0
+      },
+      "lpgKg": 7,
+      "wasteKg": 18
+    }
+  },
+  {
+    "userId": "sample-user-22",
+    "month": "2026-02",
+    "inputs": {
+      "kwh": 118,
+      "diet": "mixed",
+      "km": {
+        "car": 265,
+        "bike": 10,
+        "bus": 90,
+        "rail": 210,
+        "flight": 0
+      },
+      "lpgKg": 6.4,
+      "wasteKg": 9
+    }
+  },
+  {
+    "userId": "sample-user-22",
+    "month": "2026-03",
+    "inputs": {
+      "kwh": 157,
+      "diet": "mixed",
+      "km": {
+        "car": 255,
+        "bike": 10,
+        "bus": 90,
+        "rail": 195,
+        "flight": 0
+      },
+      "lpgKg": 5.2,
+      "wasteKg": 9
+    }
+  },
+  {
+    "userId": "sample-user-22",
+    "month": "2026-04",
+    "inputs": {
+      "kwh": 175,
+      "diet": "mixed",
+      "km": {
+        "car": 240,
+        "bike": 10,
+        "bus": 95,
+        "rail": 210,
+        "flight": 0
+      },
+      "lpgKg": 5.2,
+      "wasteKg": 9
+    }
+  },
+  {
+    "userId": "sample-user-22",
+    "month": "2026-05",
+    "inputs": {
+      "kwh": 197,
+      "diet": "mixed",
+      "km": {
+        "car": 215,
+        "bike": 10,
+        "bus": 90,
+        "rail": 205,
+        "flight": 0
+      },
+      "lpgKg": 6.1,
+      "wasteKg": 9
+    }
+  },
+  {
+    "userId": "sample-user-22",
+    "month": "2026-06",
+    "inputs": {
+      "kwh": 171,
+      "diet": "mixed",
+      "km": {
+        "car": 230,
+        "bike": 10,
+        "bus": 110,
+        "rail": 175,
+        "flight": 0
+      },
+      "lpgKg": 6,
+      "wasteKg": 8
+    }
+  },
+  {
+    "userId": "sample-user-22",
+    "month": "2026-07",
+    "inputs": {
+      "kwh": 150,
+      "diet": "mixed",
+      "km": {
+        "car": 235,
+        "bike": 10,
+        "bus": 110,
+        "rail": 215,
+        "flight": 0
+      },
+      "lpgKg": 5.9,
+      "wasteKg": 9
+    }
+  },
+  {
+    "userId": "sample-user-22",
+    "month": "2026-08",
+    "inputs": {
+      "kwh": 129,
+      "diet": "mixed",
+      "km": {
+        "car": 235,
+        "bike": 10,
+        "bus": 95,
+        "rail": 175,
+        "flight": 0
+      },
+      "lpgKg": 6.1,
+      "wasteKg": 9
+    }
+  },
+  {
+    "userId": "sample-user-22",
+    "month": "2026-09",
+    "inputs": {
+      "kwh": 135,
+      "diet": "mixed",
+      "km": {
+        "car": 225,
+        "bike": 10,
+        "bus": 100,
+        "rail": 205,
+        "flight": 0
+      },
+      "lpgKg": 5.9,
+      "wasteKg": 9
+    }
+  },
+  {
+    "userId": "sample-user-22",
+    "month": "2026-10",
+    "inputs": {
+      "kwh": 106,
+      "diet": "mixed",
+      "km": {
+        "car": 210,
+        "bike": 10,
+        "bus": 120,
+        "rail": 185,
+        "flight": 1500
+      },
+      "lpgKg": 5.7,
+      "wasteKg": 7
+    }
+  },
+  {
+    "userId": "sample-user-22",
+    "month": "2026-11",
+    "inputs": {
+      "kwh": 95,
+      "diet": "mixed",
+      "km": {
+        "car": 190,
+        "bike": 10,
+        "bus": 110,
+        "rail": 200,
+        "flight": 0
+      },
+      "lpgKg": 5.9,
+      "wasteKg": 8
+    }
+  },
+  {
+    "userId": "sample-user-23",
+    "month": "2026-06",
+    "inputs": {
+      "kwh": 393,
+      "diet": "mixed",
+      "km": {
+        "car": 755,
+        "bike": 10,
+        "bus": 5,
+        "rail": 30,
+        "flight": 0
+      },
+      "lpgKg": 6.7,
+      "wasteKg": 20
+    }
+  },
+  {
+    "userId": "sample-user-23",
+    "month": "2026-07",
+    "inputs": {
+      "kwh": 284,
+      "diet": "mixed",
+      "km": {
+        "car": 720,
+        "bike": 15,
+        "bus": 10,
+        "rail": 30,
+        "flight": 0
+      },
+      "lpgKg": 6.8,
+      "wasteKg": 20
+    }
+  },
+  {
+    "userId": "sample-user-23",
+    "month": "2026-08",
+    "inputs": {
+      "kwh": 289,
+      "diet": "mixed",
+      "km": {
+        "car": 655,
+        "bike": 10,
+        "bus": 10,
+        "rail": 35,
+        "flight": 0
+      },
+      "lpgKg": 6.2,
+      "wasteKg": 17
+    }
+  },
+  {
+    "userId": "sample-user-23",
+    "month": "2026-09",
+    "inputs": {
+      "kwh": 279,
+      "diet": "mixed",
+      "km": {
+        "car": 785,
+        "bike": 10,
+        "bus": 10,
+        "rail": 30,
+        "flight": 0
+      },
+      "lpgKg": 6.1,
+      "wasteKg": 17
+    }
+  },
+  {
+    "userId": "sample-user-23",
+    "month": "2026-10",
+    "inputs": {
+      "kwh": 274,
+      "diet": "mixed",
+      "km": {
+        "car": 740,
+        "bike": 10,
+        "bus": 10,
+        "rail": 35,
+        "flight": 0
+      },
+      "lpgKg": 6.4,
+      "wasteKg": 17
+    }
+  },
+  {
+    "userId": "sample-user-23",
+    "month": "2026-11",
+    "inputs": {
+      "kwh": 211,
+      "diet": "mixed",
+      "km": {
+        "car": 625,
+        "bike": 15,
+        "bus": 10,
+        "rail": 30,
+        "flight": 0
+      },
+      "lpgKg": 6.8,
+      "wasteKg": 18
+    }
+  },
+  {
+    "userId": "sample-user-24",
+    "month": "2026-07",
+    "inputs": {
+      "kwh": 110,
+      "diet": "mixed",
+      "km": {
+        "car": 5,
+        "bike": 560,
+        "bus": 105,
+        "rail": 85,
+        "flight": 0
+      },
+      "lpgKg": 3.3,
+      "wasteKg": 21
+    }
+  },
+  {
+    "userId": "sample-user-24",
+    "month": "2026-08",
+    "inputs": {
+      "kwh": 121,
+      "diet": "mixed",
+      "km": {
+        "car": 5,
+        "bike": 560,
+        "bus": 105,
+        "rail": 100,
+        "flight": 0
+      },
+      "lpgKg": 3.7,
+      "wasteKg": 20
+    }
+  },
+  {
+    "userId": "sample-user-24",
+    "month": "2026-10",
+    "inputs": {
+      "kwh": 90,
+      "diet": "mixed",
+      "km": {
+        "car": 5,
+        "bike": 590,
+        "bus": 110,
+        "rail": 90,
+        "flight": 0
+      },
+      "lpgKg": 3.5,
+      "wasteKg": 16
+    }
+  },
+  {
+    "userId": "sample-user-24",
+    "month": "2026-11",
+    "inputs": {
+      "kwh": 91,
+      "diet": "mixed",
+      "km": {
+        "car": 5,
+        "bike": 610,
+        "bus": 100,
+        "rail": 90,
+        "flight": 0
+      },
+      "lpgKg": 3.6,
+      "wasteKg": 17
+    }
+  },
+  {
+    "userId": "sample-user-25",
+    "month": "2026-02",
+    "inputs": {
+      "kwh": 295,
+      "diet": "vegetarian",
+      "km": {
+        "car": 730,
+        "bike": 85,
+        "bus": 60,
+        "rail": 55,
+        "flight": 0
+      },
+      "lpgKg": 5.1,
+      "wasteKg": 21
+    }
+  },
+  {
+    "userId": "sample-user-25",
+    "month": "2026-03",
+    "inputs": {
+      "kwh": 309,
+      "diet": "vegetarian",
+      "km": {
+        "car": 775,
+        "bike": 95,
+        "bus": 50,
+        "rail": 50,
+        "flight": 0
+      },
+      "lpgKg": 5.3,
+      "wasteKg": 25
+    }
+  },
+  {
+    "userId": "sample-user-25",
+    "month": "2026-04",
+    "inputs": {
+      "kwh": 465,
+      "diet": "vegetarian",
+      "km": {
+        "car": 765,
+        "bike": 80,
+        "bus": 60,
+        "rail": 55,
+        "flight": 0
+      },
+      "lpgKg": 4.5,
+      "wasteKg": 24
+    }
+  },
+  {
+    "userId": "sample-user-25",
+    "month": "2026-05",
+    "inputs": {
+      "kwh": 437,
+      "diet": "vegetarian",
+      "km": {
+        "car": 710,
+        "bike": 90,
+        "bus": 50,
+        "rail": 65,
+        "flight": 0
+      },
+      "lpgKg": 4.5,
+      "wasteKg": 21
+    }
+  },
+  {
+    "userId": "sample-user-25",
+    "month": "2026-06",
+    "inputs": {
+      "kwh": 417,
+      "diet": "vegetarian",
+      "km": {
+        "car": 695,
+        "bike": 95,
+        "bus": 50,
+        "rail": 55,
+        "flight": 0
+      },
+      "lpgKg": 5.3,
+      "wasteKg": 25
+    }
+  },
+  {
+    "userId": "sample-user-25",
+    "month": "2026-07",
+    "inputs": {
+      "kwh": 325,
+      "diet": "vegetarian",
+      "km": {
+        "car": 690,
+        "bike": 85,
+        "bus": 55,
+        "rail": 55,
+        "flight": 0
+      },
+      "lpgKg": 4.7,
+      "wasteKg": 24
+    }
+  },
+  {
+    "userId": "sample-user-25",
+    "month": "2026-08",
+    "inputs": {
+      "kwh": 338,
+      "diet": "vegetarian",
+      "km": {
+        "car": 690,
+        "bike": 75,
+        "bus": 60,
+        "rail": 50,
+        "flight": 0
+      },
+      "lpgKg": 5.6,
+      "wasteKg": 22
+    }
+  },
+  {
+    "userId": "sample-user-25",
+    "month": "2026-10",
+    "inputs": {
+      "kwh": 324,
+      "diet": "vegetarian",
+      "km": {
+        "car": 800,
+        "bike": 80,
+        "bus": 55,
+        "rail": 55,
+        "flight": 0
+      },
+      "lpgKg": 5.6,
+      "wasteKg": 24
+    }
+  },
+  {
+    "userId": "sample-user-25",
+    "month": "2026-11",
+    "inputs": {
+      "kwh": 236,
+      "diet": "vegetarian",
+      "km": {
+        "car": 765,
+        "bike": 85,
+        "bus": 60,
+        "rail": 65,
+        "flight": 0
+      },
+      "lpgKg": 5.1,
+      "wasteKg": 25
+    }
+  },
+  {
+    "userId": "sample-user-26",
+    "month": "2026-01",
+    "inputs": {
+      "kwh": 188,
+      "diet": "vegan",
+      "km": {
+        "car": 455,
+        "bike": 5,
+        "bus": 15,
+        "rail": 70,
+        "flight": 2550
+      },
+      "lpgKg": 4.9,
+      "wasteKg": 16
+    }
+  },
+  {
+    "userId": "sample-user-26",
+    "month": "2026-03",
+    "inputs": {
+      "kwh": 193,
+      "diet": "vegan",
+      "km": {
+        "car": 395,
+        "bike": 5,
+        "bus": 15,
+        "rail": 60,
+        "flight": 0
+      },
+      "lpgKg": 4.2,
+      "wasteKg": 18
+    }
+  },
+  {
+    "userId": "sample-user-26",
+    "month": "2026-05",
+    "inputs": {
+      "kwh": 308,
+      "diet": "vegan",
+      "km": {
+        "car": 370,
+        "bike": 5,
+        "bus": 20,
+        "rail": 60,
+        "flight": 0
+      },
+      "lpgKg": 4.7,
+      "wasteKg": 15
+    }
+  },
+  {
+    "userId": "sample-user-26",
+    "month": "2026-06",
+    "inputs": {
+      "kwh": 227,
+      "diet": "vegan",
+      "km": {
+        "car": 395,
+        "bike": 5,
+        "bus": 20,
+        "rail": 65,
+        "flight": 0
+      },
+      "lpgKg": 4.9,
+      "wasteKg": 14
+    }
+  },
+  {
+    "userId": "sample-user-26",
+    "month": "2026-07",
+    "inputs": {
+      "kwh": 187,
+      "diet": "vegan",
+      "km": {
+        "car": 365,
+        "bike": 5,
+        "bus": 20,
+        "rail": 75,
+        "flight": 0
+      },
+      "lpgKg": 4.8,
+      "wasteKg": 15
+    }
+  },
+  {
+    "userId": "sample-user-26",
+    "month": "2026-08",
+    "inputs": {
+      "kwh": 169,
+      "diet": "vegan",
+      "km": {
+        "car": 330,
+        "bike": 5,
+        "bus": 20,
+        "rail": 75,
+        "flight": 2800
+      },
+      "lpgKg": 4.3,
+      "wasteKg": 14
+    }
+  },
+  {
+    "userId": "sample-user-26",
+    "month": "2026-09",
+    "inputs": {
+      "kwh": 160,
+      "diet": "vegan",
+      "km": {
+        "car": 305,
+        "bike": 5,
+        "bus": 20,
+        "rail": 75,
+        "flight": 1750
+      },
+      "lpgKg": 4.5,
+      "wasteKg": 16
+    }
+  },
+  {
+    "userId": "sample-user-26",
+    "month": "2026-10",
+    "inputs": {
+      "kwh": 158,
+      "diet": "vegan",
+      "km": {
+        "car": 340,
+        "bike": 5,
+        "bus": 20,
+        "rail": 75,
+        "flight": 2200
+      },
+      "lpgKg": 4.8,
+      "wasteKg": 12
+    }
+  },
+  {
+    "userId": "sample-user-26",
+    "month": "2026-11",
+    "inputs": {
+      "kwh": 143,
+      "diet": "vegan",
+      "km": {
+        "car": 295,
+        "bike": 5,
+        "bus": 25,
+        "rail": 65,
+        "flight": 1900
+      },
+      "lpgKg": 4.4,
+      "wasteKg": 14
+    }
+  },
+  {
+    "userId": "sample-user-27",
+    "month": "2025-12",
+    "inputs": {
+      "kwh": 250,
+      "diet": "mixed",
+      "km": {
+        "car": 530,
+        "bike": 105,
+        "bus": 20,
+        "rail": 50,
+        "flight": 0
+      },
+      "lpgKg": 7,
+      "wasteKg": 25
+    }
+  },
+  {
+    "userId": "sample-user-27",
+    "month": "2026-02",
+    "inputs": {
+      "kwh": 242,
+      "diet": "mixed",
+      "km": {
+        "car": 455,
+        "bike": 100,
+        "bus": 20,
+        "rail": 55,
+        "flight": 0
+      },
+      "lpgKg": 6.9,
+      "wasteKg": 25
+    }
+  },
+  {
+    "userId": "sample-user-27",
+    "month": "2026-03",
+    "inputs": {
+      "kwh": 271,
+      "diet": "mixed",
+      "km": {
+        "car": 385,
+        "bike": 110,
+        "bus": 20,
+        "rail": 55,
+        "flight": 0
+      },
+      "lpgKg": 7.7,
+      "wasteKg": 28
+    }
+  },
+  {
+    "userId": "sample-user-27",
+    "month": "2026-05",
+    "inputs": {
+      "kwh": 358,
+      "diet": "mixed",
+      "km": {
+        "car": 420,
+        "bike": 110,
+        "bus": 15,
+        "rail": 55,
+        "flight": 800
+      },
+      "lpgKg": 6.3,
+      "wasteKg": 24
+    }
+  },
+  {
+    "userId": "sample-user-27",
+    "month": "2026-06",
+    "inputs": {
+      "kwh": 364,
+      "diet": "mixed",
+      "km": {
+        "car": 385,
+        "bike": 100,
+        "bus": 20,
+        "rail": 50,
+        "flight": 0
+      },
+      "lpgKg": 6.3,
+      "wasteKg": 26
+    }
+  },
+  {
+    "userId": "sample-user-27",
+    "month": "2026-07",
+    "inputs": {
+      "kwh": 269,
+      "diet": "mixed",
+      "km": {
+        "car": 360,
+        "bike": 120,
+        "bus": 20,
+        "rail": 45,
+        "flight": 0
+      },
+      "lpgKg": 7,
+      "wasteKg": 22
+    }
+  },
+  {
+    "userId": "sample-user-27",
+    "month": "2026-08",
+    "inputs": {
+      "kwh": 296,
+      "diet": "mixed",
+      "km": {
+        "car": 410,
+        "bike": 95,
+        "bus": 20,
+        "rail": 50,
+        "flight": 0
+      },
+      "lpgKg": 6.8,
+      "wasteKg": 20
+    }
+  },
+  {
+    "userId": "sample-user-27",
+    "month": "2026-09",
+    "inputs": {
+      "kwh": 269,
+      "diet": "mixed",
+      "km": {
+        "car": 335,
+        "bike": 95,
+        "bus": 20,
+        "rail": 50,
+        "flight": 1650
+      },
+      "lpgKg": 6.9,
+      "wasteKg": 21
+    }
+  },
+  {
+    "userId": "sample-user-27",
+    "month": "2026-11",
+    "inputs": {
+      "kwh": 189,
+      "diet": "mixed",
+      "km": {
+        "car": 390,
+        "bike": 110,
+        "bus": 25,
+        "rail": 50,
+        "flight": 0
+      },
+      "lpgKg": 7.6,
+      "wasteKg": 19
+    }
+  },
+  {
+    "userId": "sample-user-28",
+    "month": "2026-07",
+    "inputs": {
+      "kwh": 148,
+      "diet": "mixed",
+      "km": {
+        "car": 35,
+        "bike": 440,
+        "bus": 50,
+        "rail": 45,
+        "flight": 0
+      },
+      "lpgKg": 4.4,
+      "wasteKg": 14
+    }
+  },
+  {
+    "userId": "sample-user-28",
+    "month": "2026-09",
+    "inputs": {
+      "kwh": 164,
+      "diet": "mixed",
+      "km": {
+        "car": 35,
+        "bike": 485,
+        "bus": 50,
+        "rail": 45,
+        "flight": 0
+      },
+      "lpgKg": 4.7,
+      "wasteKg": 13
+    }
+  },
+  {
+    "userId": "sample-user-28",
+    "month": "2026-10",
+    "inputs": {
+      "kwh": 168,
+      "diet": "mixed",
+      "km": {
+        "car": 40,
+        "bike": 510,
+        "bus": 55,
+        "rail": 40,
+        "flight": 0
+      },
+      "lpgKg": 4,
+      "wasteKg": 15
+    }
+  },
+  {
+    "userId": "sample-user-28",
+    "month": "2026-11",
+    "inputs": {
+      "kwh": 125,
+      "diet": "mixed",
+      "km": {
+        "car": 40,
+        "bike": 530,
+        "bus": 45,
+        "rail": 45,
+        "flight": 0
+      },
+      "lpgKg": 4.7,
+      "wasteKg": 15
+    }
+  },
+  {
+    "userId": "sample-user-29",
+    "month": "2026-03",
+    "inputs": {
+      "kwh": 186,
+      "diet": "mixed",
+      "km": {
+        "car": 415,
+        "bike": 60,
+        "bus": 45,
+        "rail": 110,
+        "flight": 0
+      },
+      "lpgKg": 4.4,
+      "wasteKg": 12
+    }
+  },
+  {
+    "userId": "sample-user-29",
+    "month": "2026-04",
+    "inputs": {
+      "kwh": 246,
+      "diet": "mixed",
+      "km": {
+        "car": 440,
+        "bike": 65,
+        "bus": 40,
+        "rail": 105,
+        "flight": 0
+      },
+      "lpgKg": 4.7,
+      "wasteKg": 13
+    }
+  },
+  {
+    "userId": "sample-user-29",
+    "month": "2026-05",
+    "inputs": {
+      "kwh": 248,
+      "diet": "mixed",
+      "km": {
+        "car": 375,
+        "bike": 55,
+        "bus": 40,
+        "rail": 110,
+        "flight": 0
+      },
+      "lpgKg": 4.6,
+      "wasteKg": 13
+    }
+  },
+  {
+    "userId": "sample-user-29",
+    "month": "2026-06",
+    "inputs": {
+      "kwh": 218,
+      "diet": "mixed",
+      "km": {
+        "car": 355,
+        "bike": 65,
+        "bus": 40,
+        "rail": 115,
+        "flight": 0
+      },
+      "lpgKg": 3.9,
+      "wasteKg": 10
+    }
+  },
+  {
+    "userId": "sample-user-29",
+    "month": "2026-07",
+    "inputs": {
+      "kwh": 193,
+      "diet": "mixed",
+      "km": {
+        "car": 395,
+        "bike": 65,
+        "bus": 45,
+        "rail": 105,
+        "flight": 0
+      },
+      "lpgKg": 3.9,
+      "wasteKg": 12
+    }
+  },
+  {
+    "userId": "sample-user-29",
+    "month": "2026-08",
+    "inputs": {
+      "kwh": 176,
+      "diet": "mixed",
+      "km": {
+        "car": 410,
+        "bike": 60,
+        "bus": 40,
+        "rail": 100,
+        "flight": 0
+      },
+      "lpgKg": 3.8,
+      "wasteKg": 12
+    }
+  },
+  {
+    "userId": "sample-user-29",
+    "month": "2026-09",
+    "inputs": {
+      "kwh": 194,
+      "diet": "mixed",
+      "km": {
+        "car": 400,
+        "bike": 60,
+        "bus": 50,
+        "rail": 110,
+        "flight": 0
+      },
+      "lpgKg": 4.1,
+      "wasteKg": 11
+    }
+  },
+  {
+    "userId": "sample-user-29",
+    "month": "2026-10",
+    "inputs": {
+      "kwh": 147,
+      "diet": "mixed",
+      "km": {
+        "car": 310,
+        "bike": 65,
+        "bus": 45,
+        "rail": 95,
+        "flight": 0
+      },
+      "lpgKg": 4,
+      "wasteKg": 10
+    }
+  },
+  {
+    "userId": "sample-user-29",
+    "month": "2026-11",
+    "inputs": {
+      "kwh": 132,
+      "diet": "mixed",
+      "km": {
+        "car": 345,
+        "bike": 70,
+        "bus": 50,
+        "rail": 100,
+        "flight": 0
+      },
+      "lpgKg": 4.1,
+      "wasteKg": 11
+    }
+  },
+  {
+    "userId": "sample-user-30",
+    "month": "2025-12",
+    "inputs": {
+      "kwh": 170,
+      "diet": "meat_heavy",
+      "km": {
+        "car": 320,
+        "bike": 10,
+        "bus": 15,
+        "rail": 345,
+        "flight": 0
+      },
+      "lpgKg": 5.6,
+      "wasteKg": 15
+    }
+  },
+  {
+    "userId": "sample-user-30",
+    "month": "2026-01",
+    "inputs": {
+      "kwh": 154,
+      "diet": "meat_heavy",
+      "km": {
+        "car": 360,
+        "bike": 10,
+        "bus": 15,
+        "rail": 355,
+        "flight": 0
+      },
+      "lpgKg": 6.1,
+      "wasteKg": 18
+    }
+  },
+  {
+    "userId": "sample-user-30",
+    "month": "2026-03",
+    "inputs": {
+      "kwh": 182,
+      "diet": "meat_heavy",
+      "km": {
+        "car": 350,
+        "bike": 10,
+        "bus": 15,
+        "rail": 385,
+        "flight": 0
+      },
+      "lpgKg": 5.9,
+      "wasteKg": 15
+    }
+  },
+  {
+    "userId": "sample-user-30",
+    "month": "2026-04",
+    "inputs": {
+      "kwh": 206,
+      "diet": "meat_heavy",
+      "km": {
+        "car": 355,
+        "bike": 10,
+        "bus": 15,
+        "rail": 390,
+        "flight": 0
+      },
+      "lpgKg": 5.9,
+      "wasteKg": 14
+    }
+  },
+  {
+    "userId": "sample-user-30",
+    "month": "2026-05",
+    "inputs": {
+      "kwh": 240,
+      "diet": "meat_heavy",
+      "km": {
+        "car": 350,
+        "bike": 10,
+        "bus": 20,
+        "rail": 405,
+        "flight": 1500
+      },
+      "lpgKg": 5.2,
+      "wasteKg": 15
+    }
+  },
+  {
+    "userId": "sample-user-30",
+    "month": "2026-07",
+    "inputs": {
+      "kwh": 183,
+      "diet": "mixed",
+      "km": {
+        "car": 300,
+        "bike": 10,
+        "bus": 20,
+        "rail": 405,
+        "flight": 0
+      },
+      "lpgKg": 5.6,
+      "wasteKg": 15
+    }
+  },
+  {
+    "userId": "sample-user-30",
+    "month": "2026-08",
+    "inputs": {
+      "kwh": 154,
+      "diet": "mixed",
+      "km": {
+        "car": 290,
+        "bike": 10,
+        "bus": 20,
+        "rail": 350,
+        "flight": 0
+      },
+      "lpgKg": 5.4,
+      "wasteKg": 12
+    }
+  },
+  {
+    "userId": "sample-user-30",
+    "month": "2026-09",
+    "inputs": {
+      "kwh": 172,
+      "diet": "mixed",
+      "km": {
+        "car": 295,
+        "bike": 10,
+        "bus": 20,
+        "rail": 380,
+        "flight": 0
+      },
+      "lpgKg": 6.1,
+      "wasteKg": 14
+    }
+  },
+  {
+    "userId": "sample-user-30",
+    "month": "2026-10",
+    "inputs": {
+      "kwh": 132,
+      "diet": "mixed",
+      "km": {
+        "car": 295,
+        "bike": 10,
+        "bus": 15,
+        "rail": 410,
+        "flight": 0
+      },
+      "lpgKg": 6.4,
+      "wasteKg": 14
+    }
+  },
+  {
+    "userId": "sample-user-30",
+    "month": "2026-11",
+    "inputs": {
+      "kwh": 133,
+      "diet": "mixed",
+      "km": {
+        "car": 280,
+        "bike": 10,
+        "bus": 15,
+        "rail": 340,
+        "flight": 0
+      },
+      "lpgKg": 5.3,
+      "wasteKg": 11
+    }
+  },
+  {
+    "userId": "sample-user-31",
+    "month": "2025-12",
+    "inputs": {
+      "kwh": 182,
+      "diet": "vegetarian",
+      "km": {
+        "car": 515,
+        "bike": 130,
+        "bus": 45,
+        "rail": 10,
+        "flight": 0
+      },
+      "lpgKg": 9,
+      "wasteKg": 35
+    }
+  },
+  {
+    "userId": "sample-user-31",
+    "month": "2026-01",
+    "inputs": {
+      "kwh": 196,
+      "diet": "vegetarian",
+      "km": {
+        "car": 410,
+        "bike": 135,
+        "bus": 50,
+        "rail": 10,
+        "flight": 0
+      },
+      "lpgKg": 8.2,
+      "wasteKg": 32
+    }
+  },
+  {
+    "userId": "sample-user-31",
+    "month": "2026-02",
+    "inputs": {
+      "kwh": 164,
+      "diet": "vegetarian",
+      "km": {
+        "car": 445,
+        "bike": 120,
+        "bus": 50,
+        "rail": 10,
+        "flight": 0
+      },
+      "lpgKg": 9.9,
+      "wasteKg": 28
+    }
+  },
+  {
+    "userId": "sample-user-31",
+    "month": "2026-03",
+    "inputs": {
+      "kwh": 188,
+      "diet": "vegetarian",
+      "km": {
+        "car": 465,
+        "bike": 130,
+        "bus": 50,
+        "rail": 10,
+        "flight": 0
+      },
+      "lpgKg": 9.8,
+      "wasteKg": 31
+    }
+  },
+  {
+    "userId": "sample-user-31",
+    "month": "2026-05",
+    "inputs": {
+      "kwh": 319,
+      "diet": "vegetarian",
+      "km": {
+        "car": 435,
+        "bike": 130,
+        "bus": 55,
+        "rail": 10,
+        "flight": 0
+      },
+      "lpgKg": 8.3,
+      "wasteKg": 29
+    }
+  },
+  {
+    "userId": "sample-user-31",
+    "month": "2026-06",
+    "inputs": {
+      "kwh": 253,
+      "diet": "vegetarian",
+      "km": {
+        "car": 450,
+        "bike": 110,
+        "bus": 60,
+        "rail": 10,
+        "flight": 0
+      },
+      "lpgKg": 9,
+      "wasteKg": 23
+    }
+  },
+  {
+    "userId": "sample-user-31",
+    "month": "2026-07",
+    "inputs": {
+      "kwh": 224,
+      "diet": "vegetarian",
+      "km": {
+        "car": 430,
+        "bike": 120,
+        "bus": 60,
+        "rail": 10,
+        "flight": 0
+      },
+      "lpgKg": 8.1,
+      "wasteKg": 28
+    }
+  },
+  {
+    "userId": "sample-user-31",
+    "month": "2026-08",
+    "inputs": {
+      "kwh": 217,
+      "diet": "vegetarian",
+      "km": {
+        "car": 350,
+        "bike": 135,
+        "bus": 50,
+        "rail": 10,
+        "flight": 0
+      },
+      "lpgKg": 9.3,
+      "wasteKg": 25
+    }
+  },
+  {
+    "userId": "sample-user-31",
+    "month": "2026-09",
+    "inputs": {
+      "kwh": 199,
+      "diet": "vegetarian",
+      "km": {
+        "car": 340,
+        "bike": 140,
+        "bus": 60,
+        "rail": 10,
+        "flight": 0
+      },
+      "lpgKg": 8.5,
+      "wasteKg": 23
+    }
+  },
+  {
+    "userId": "sample-user-31",
+    "month": "2026-10",
+    "inputs": {
+      "kwh": 164,
+      "diet": "vegetarian",
+      "km": {
+        "car": 345,
+        "bike": 130,
+        "bus": 65,
+        "rail": 10,
+        "flight": 0
+      },
+      "lpgKg": 9.1,
+      "wasteKg": 21
+    }
+  },
+  {
+    "userId": "sample-user-31",
+    "month": "2026-11",
+    "inputs": {
+      "kwh": 157,
+      "diet": "vegetarian",
+      "km": {
+        "car": 335,
+        "bike": 125,
+        "bus": 55,
+        "rail": 10,
+        "flight": 0
+      },
+      "lpgKg": 7.9,
+      "wasteKg": 21
+    }
+  },
+  {
+    "userId": "sample-user-32",
+    "month": "2026-06",
+    "inputs": {
+      "kwh": 153,
+      "diet": "mixed",
+      "km": {
+        "car": 50,
+        "bike": 515,
+        "bus": 30,
+        "rail": 40,
+        "flight": 0
+      },
+      "lpgKg": 3.1,
+      "wasteKg": 13
+    }
+  },
+  {
+    "userId": "sample-user-32",
+    "month": "2026-07",
+    "inputs": {
+      "kwh": 120,
+      "diet": "mixed",
+      "km": {
+        "car": 55,
+        "bike": 540,
+        "bus": 25,
+        "rail": 40,
+        "flight": 0
+      },
+      "lpgKg": 3.4,
+      "wasteKg": 11
+    }
+  },
+  {
+    "userId": "sample-user-32",
+    "month": "2026-08",
+    "inputs": {
+      "kwh": 102,
+      "diet": "mixed",
+      "km": {
+        "car": 50,
+        "bike": 610,
+        "bus": 25,
+        "rail": 40,
+        "flight": 0
+      },
+      "lpgKg": 3.2,
+      "wasteKg": 13
+    }
+  },
+  {
+    "userId": "sample-user-32",
+    "month": "2026-09",
+    "inputs": {
+      "kwh": 98,
+      "diet": "mixed",
+      "km": {
+        "car": 45,
+        "bike": 595,
+        "bus": 25,
+        "rail": 40,
+        "flight": 0
+      },
+      "lpgKg": 3,
+      "wasteKg": 12
+    }
+  },
+  {
+    "userId": "sample-user-32",
+    "month": "2026-10",
+    "inputs": {
+      "kwh": 99,
+      "diet": "mixed",
+      "km": {
+        "car": 45,
+        "bike": 585,
+        "bus": 25,
+        "rail": 35,
+        "flight": 0
+      },
+      "lpgKg": 2.8,
+      "wasteKg": 12
+    }
+  },
+  {
+    "userId": "sample-user-32",
+    "month": "2026-11",
+    "inputs": {
+      "kwh": 98,
+      "diet": "mixed",
+      "km": {
+        "car": 50,
+        "bike": 635,
+        "bus": 25,
+        "rail": 35,
+        "flight": 0
+      },
+      "lpgKg": 2.8,
+      "wasteKg": 11
+    }
+  },
+  {
+    "userId": "sample-user-33",
+    "month": "2025-12",
+    "inputs": {
+      "kwh": 67,
+      "diet": "vegetarian",
+      "km": {
+        "car": 25,
+        "bike": 70,
+        "bus": 155,
+        "rail": 85,
+        "flight": 0
+      },
+      "lpgKg": 3,
+      "wasteKg": 7
+    }
+  },
+  {
+    "userId": "sample-user-33",
+    "month": "2026-01",
+    "inputs": {
+      "kwh": 64,
+      "diet": "vegetarian",
+      "km": {
+        "car": 20,
+        "bike": 70,
+        "bus": 160,
+        "rail": 105,
+        "flight": 900
+      },
+      "lpgKg": 2.6,
+      "wasteKg": 6
+    }
+  },
+  {
+    "userId": "sample-user-33",
+    "month": "2026-02",
+    "inputs": {
+      "kwh": 67,
+      "diet": "vegetarian",
+      "km": {
+        "car": 20,
+        "bike": 80,
+        "bus": 150,
+        "rail": 80,
+        "flight": 0
+      },
+      "lpgKg": 2.9,
+      "wasteKg": 6
+    }
+  },
+  {
+    "userId": "sample-user-33",
+    "month": "2026-03",
+    "inputs": {
+      "kwh": 85,
+      "diet": "vegetarian",
+      "km": {
+        "car": 20,
+        "bike": 70,
+        "bus": 145,
+        "rail": 100,
+        "flight": 0
+      },
+      "lpgKg": 2.9,
+      "wasteKg": 6
+    }
+  },
+  {
+    "userId": "sample-user-33",
+    "month": "2026-04",
+    "inputs": {
+      "kwh": 102,
+      "diet": "vegetarian",
+      "km": {
+        "car": 20,
+        "bike": 75,
+        "bus": 155,
+        "rail": 100,
+        "flight": 1300
+      },
+      "lpgKg": 2.7,
+      "wasteKg": 5
+    }
+  },
+  {
+    "userId": "sample-user-33",
+    "month": "2026-05",
+    "inputs": {
+      "kwh": 100,
+      "diet": "vegetarian",
+      "km": {
+        "car": 20,
+        "bike": 75,
+        "bus": 170,
+        "rail": 100,
+        "flight": 1250
+      },
+      "lpgKg": 3.1,
+      "wasteKg": 6
+    }
+  },
+  {
+    "userId": "sample-user-33",
+    "month": "2026-06",
+    "inputs": {
+      "kwh": 109,
+      "diet": "vegetarian",
+      "km": {
+        "car": 20,
+        "bike": 75,
+        "bus": 170,
+        "rail": 85,
+        "flight": 0
+      },
+      "lpgKg": 3,
+      "wasteKg": 6
+    }
+  },
+  {
+    "userId": "sample-user-33",
+    "month": "2026-07",
+    "inputs": {
+      "kwh": 84,
+      "diet": "vegetarian",
+      "km": {
+        "car": 20,
+        "bike": 70,
+        "bus": 175,
+        "rail": 95,
+        "flight": 0
+      },
+      "lpgKg": 2.7,
+      "wasteKg": 6
+    }
+  },
+  {
+    "userId": "sample-user-33",
+    "month": "2026-08",
+    "inputs": {
+      "kwh": 79,
+      "diet": "vegetarian",
+      "km": {
+        "car": 20,
+        "bike": 75,
+        "bus": 170,
+        "rail": 80,
+        "flight": 0
+      },
+      "lpgKg": 3.2,
+      "wasteKg": 5
+    }
+  },
+  {
+    "userId": "sample-user-33",
+    "month": "2026-09",
+    "inputs": {
+      "kwh": 76,
+      "diet": "vegetarian",
+      "km": {
+        "car": 15,
+        "bike": 70,
+        "bus": 160,
+        "rail": 85,
+        "flight": 0
+      },
+      "lpgKg": 3.1,
+      "wasteKg": 4
+    }
+  },
+  {
+    "userId": "sample-user-33",
+    "month": "2026-10",
+    "inputs": {
+      "kwh": 66,
+      "diet": "vegetarian",
+      "km": {
+        "car": 15,
+        "bike": 75,
+        "bus": 170,
+        "rail": 85,
+        "flight": 0
+      },
+      "lpgKg": 2.7,
+      "wasteKg": 4
+    }
+  },
+  {
+    "userId": "sample-user-33",
+    "month": "2026-11",
+    "inputs": {
+      "kwh": 57,
+      "diet": "vegetarian",
+      "km": {
+        "car": 15,
+        "bike": 65,
+        "bus": 180,
+        "rail": 85,
+        "flight": 0
+      },
+      "lpgKg": 2.8,
+      "wasteKg": 5
+    }
+  },
+  {
+    "userId": "sample-user-34",
+    "month": "2025-12",
+    "inputs": {
+      "kwh": 107,
+      "diet": "vegetarian",
+      "km": {
+        "car": 410,
+        "bike": 75,
+        "bus": 45,
+        "rail": 380,
+        "flight": 0
+      },
+      "lpgKg": 3.6,
+      "wasteKg": 11
+    }
+  },
+  {
+    "userId": "sample-user-34",
+    "month": "2026-01",
+    "inputs": {
+      "kwh": 97,
+      "diet": "vegetarian",
+      "km": {
+        "car": 450,
+        "bike": 65,
+        "bus": 45,
+        "rail": 350,
+        "flight": 0
+      },
+      "lpgKg": 3.9,
+      "wasteKg": 11
+    }
+  },
+  {
+    "userId": "sample-user-34",
+    "month": "2026-02",
+    "inputs": {
+      "kwh": 96,
+      "diet": "vegetarian",
+      "km": {
+        "car": 430,
+        "bike": 75,
+        "bus": 45,
+        "rail": 395,
+        "flight": 0
+      },
+      "lpgKg": 4,
+      "wasteKg": 10
+    }
+  },
+  {
+    "userId": "sample-user-34",
+    "month": "2026-03",
+    "inputs": {
+      "kwh": 128,
+      "diet": "vegetarian",
+      "km": {
+        "car": 445,
+        "bike": 75,
+        "bus": 40,
+        "rail": 370,
+        "flight": 0
+      },
+      "lpgKg": 4,
+      "wasteKg": 12
+    }
+  },
+  {
+    "userId": "sample-user-34",
+    "month": "2026-06",
+    "inputs": {
+      "kwh": 185,
+      "diet": "vegetarian",
+      "km": {
+        "car": 460,
+        "bike": 75,
+        "bus": 45,
+        "rail": 405,
+        "flight": 0
+      },
+      "lpgKg": 3.7,
+      "wasteKg": 11
+    }
+  },
+  {
+    "userId": "sample-user-34",
+    "month": "2026-07",
+    "inputs": {
+      "kwh": 146,
+      "diet": "vegetarian",
+      "km": {
+        "car": 410,
+        "bike": 70,
+        "bus": 50,
+        "rail": 390,
+        "flight": 2150
+      },
+      "lpgKg": 4,
+      "wasteKg": 10
+    }
+  },
+  {
+    "userId": "sample-user-34",
+    "month": "2026-09",
+    "inputs": {
+      "kwh": 122,
+      "diet": "vegetarian",
+      "km": {
+        "car": 405,
+        "bike": 65,
+        "bus": 40,
+        "rail": 370,
+        "flight": 0
+      },
+      "lpgKg": 3.8,
+      "wasteKg": 11
+    }
+  },
+  {
+    "userId": "sample-user-34",
+    "month": "2026-10",
+    "inputs": {
+      "kwh": 130,
+      "diet": "vegetarian",
+      "km": {
+        "car": 470,
+        "bike": 65,
+        "bus": 40,
+        "rail": 335,
+        "flight": 0
+      },
+      "lpgKg": 3.6,
+      "wasteKg": 11
+    }
+  },
+  {
+    "userId": "sample-user-34",
+    "month": "2026-11",
+    "inputs": {
+      "kwh": 96,
+      "diet": "vegetarian",
+      "km": {
+        "car": 385,
+        "bike": 65,
+        "bus": 45,
+        "rail": 375,
+        "flight": 0
+      },
+      "lpgKg": 3.9,
+      "wasteKg": 11
+    }
+  },
+  {
+    "userId": "sample-user-35",
+    "month": "2026-02",
+    "inputs": {
+      "kwh": 71,
+      "diet": "mixed",
+      "km": {
+        "car": 0,
+        "bike": 75,
+        "bus": 215,
+        "rail": 65,
+        "flight": 0
+      },
+      "lpgKg": 3.8,
+      "wasteKg": 8
+    }
+  },
+  {
+    "userId": "sample-user-35",
+    "month": "2026-03",
+    "inputs": {
+      "kwh": 82,
+      "diet": "mixed",
+      "km": {
+        "car": 0,
+        "bike": 65,
+        "bus": 220,
+        "rail": 60,
+        "flight": 650
+      },
+      "lpgKg": 3.4,
+      "wasteKg": 8
+    }
+  },
+  {
+    "userId": "sample-user-35",
+    "month": "2026-04",
+    "inputs": {
+      "kwh": 85,
+      "diet": "mixed",
+      "km": {
+        "car": 0,
+        "bike": 65,
+        "bus": 235,
+        "rail": 55,
+        "flight": 0
+      },
+      "lpgKg": 3.3,
+      "wasteKg": 8
+    }
+  },
+  {
+    "userId": "sample-user-35",
+    "month": "2026-06",
+    "inputs": {
+      "kwh": 100,
+      "diet": "mixed",
+      "km": {
+        "car": 0,
+        "bike": 70,
+        "bus": 230,
+        "rail": 60,
+        "flight": 2000
+      },
+      "lpgKg": 3.8,
+      "wasteKg": 7
+    }
+  },
+  {
+    "userId": "sample-user-35",
+    "month": "2026-07",
+    "inputs": {
+      "kwh": 78,
+      "diet": "mixed",
+      "km": {
+        "car": 0,
+        "bike": 75,
+        "bus": 270,
+        "rail": 70,
+        "flight": 0
+      },
+      "lpgKg": 3.4,
+      "wasteKg": 7
+    }
+  },
+  {
+    "userId": "sample-user-35",
+    "month": "2026-08",
+    "inputs": {
+      "kwh": 70,
+      "diet": "mixed",
+      "km": {
+        "car": 0,
+        "bike": 65,
+        "bus": 240,
+        "rail": 60,
+        "flight": 0
+      },
+      "lpgKg": 3.1,
+      "wasteKg": 7
+    }
+  },
+  {
+    "userId": "sample-user-35",
+    "month": "2026-09",
+    "inputs": {
+      "kwh": 61,
+      "diet": "mixed",
+      "km": {
+        "car": 0,
+        "bike": 65,
+        "bus": 270,
+        "rail": 60,
+        "flight": 0
+      },
+      "lpgKg": 3.4,
+      "wasteKg": 7
+    }
+  },
+  {
+    "userId": "sample-user-35",
+    "month": "2026-11",
+    "inputs": {
+      "kwh": 56,
+      "diet": "mixed",
+      "km": {
+        "car": 0,
+        "bike": 70,
+        "bus": 280,
+        "rail": 55,
+        "flight": 0
+      },
+      "lpgKg": 3.4,
+      "wasteKg": 7
+    }
+  },
+  {
+    "userId": "sample-user-36",
+    "month": "2026-01",
+    "inputs": {
+      "kwh": 120,
+      "diet": "pescatarian",
+      "km": {
+        "car": 505,
+        "bike": 60,
+        "bus": 45,
+        "rail": 260,
+        "flight": 0
+      },
+      "lpgKg": 3.6,
+      "wasteKg": 13
+    }
+  },
+  {
+    "userId": "sample-user-36",
+    "month": "2026-02",
+    "inputs": {
+      "kwh": 135,
+      "diet": "pescatarian",
+      "km": {
+        "car": 465,
+        "bike": 60,
+        "bus": 50,
+        "rail": 295,
+        "flight": 0
+      },
+      "lpgKg": 4.4,
+      "wasteKg": 14
+    }
+  },
+  {
+    "userId": "sample-user-36",
+    "month": "2026-03",
+    "inputs": {
+      "kwh": 134,
+      "diet": "pescatarian",
+      "km": {
+        "car": 460,
+        "bike": 50,
+        "bus": 55,
+        "rail": 270,
+        "flight": 0
+      },
+      "lpgKg": 3.9,
+      "wasteKg": 11
+    }
+  },
+  {
+    "userId": "sample-user-36",
+    "month": "2026-04",
+    "inputs": {
+      "kwh": 166,
+      "diet": "pescatarian",
+      "km": {
+        "car": 495,
+        "bike": 50,
+        "bus": 60,
+        "rail": 295,
+        "flight": 0
+      },
+      "lpgKg": 4.1,
+      "wasteKg": 12
+    }
+  },
+  {
+    "userId": "sample-user-36",
+    "month": "2026-05",
+    "inputs": {
+      "kwh": 204,
+      "diet": "pescatarian",
+      "km": {
+        "car": 490,
+        "bike": 55,
+        "bus": 50,
+        "rail": 325,
+        "flight": 0
+      },
+      "lpgKg": 4.3,
+      "wasteKg": 11
+    }
+  },
+  {
+    "userId": "sample-user-36",
+    "month": "2026-06",
+    "inputs": {
+      "kwh": 195,
+      "diet": "pescatarian",
+      "km": {
+        "car": 445,
+        "bike": 50,
+        "bus": 60,
+        "rail": 275,
+        "flight": 0
+      },
+      "lpgKg": 3.9,
+      "wasteKg": 11
+    }
+  },
+  {
+    "userId": "sample-user-36",
+    "month": "2026-07",
+    "inputs": {
+      "kwh": 132,
+      "diet": "pescatarian",
+      "km": {
+        "car": 395,
+        "bike": 60,
+        "bus": 55,
+        "rail": 280,
+        "flight": 0
+      },
+      "lpgKg": 4.1,
+      "wasteKg": 11
+    }
+  },
+  {
+    "userId": "sample-user-36",
+    "month": "2026-08",
+    "inputs": {
+      "kwh": 113,
+      "diet": "pescatarian",
+      "km": {
+        "car": 365,
+        "bike": 60,
+        "bus": 60,
+        "rail": 270,
+        "flight": 0
+      },
+      "lpgKg": 3.9,
+      "wasteKg": 12
+    }
+  },
+  {
+    "userId": "sample-user-36",
+    "month": "2026-09",
+    "inputs": {
+      "kwh": 137,
+      "diet": "pescatarian",
+      "km": {
+        "car": 390,
+        "bike": 55,
+        "bus": 60,
+        "rail": 320,
+        "flight": 0
+      },
+      "lpgKg": 4.1,
+      "wasteKg": 11
+    }
+  },
+  {
+    "userId": "sample-user-36",
+    "month": "2026-10",
+    "inputs": {
+      "kwh": 104,
+      "diet": "pescatarian",
+      "km": {
+        "car": 400,
+        "bike": 50,
+        "bus": 60,
+        "rail": 265,
+        "flight": 1250
+      },
+      "lpgKg": 4.1,
+      "wasteKg": 11
+    }
+  },
+  {
+    "userId": "sample-user-36",
+    "month": "2026-11",
+    "inputs": {
+      "kwh": 99,
+      "diet": "pescatarian",
+      "km": {
+        "car": 325,
+        "bike": 60,
+        "bus": 60,
+        "rail": 270,
+        "flight": 0
+      },
+      "lpgKg": 3.9,
+      "wasteKg": 10
+    }
+  },
+  {
+    "userId": "sample-user-37",
+    "month": "2026-01",
+    "inputs": {
+      "kwh": 141,
+      "diet": "mixed",
+      "km": {
+        "car": 545,
+        "bike": 30,
+        "bus": 80,
+        "rail": 235,
+        "flight": 0
+      },
+      "lpgKg": 5.1,
+      "wasteKg": 11
+    }
+  },
+  {
+    "userId": "sample-user-37",
+    "month": "2026-02",
+    "inputs": {
+      "kwh": 181,
+      "diet": "mixed",
+      "km": {
+        "car": 505,
+        "bike": 35,
+        "bus": 75,
+        "rail": 250,
+        "flight": 0
+      },
+      "lpgKg": 5.1,
+      "wasteKg": 9
+    }
+  },
+  {
+    "userId": "sample-user-37",
+    "month": "2026-03",
+    "inputs": {
+      "kwh": 192,
+      "diet": "mixed",
+      "km": {
+        "car": 515,
+        "bike": 35,
+        "bus": 70,
+        "rail": 285,
+        "flight": 0
+      },
+      "lpgKg": 5,
+      "wasteKg": 10
+    }
+  },
+  {
+    "userId": "sample-user-37",
+    "month": "2026-04",
+    "inputs": {
+      "kwh": 263,
+      "diet": "mixed",
+      "km": {
+        "car": 465,
+        "bike": 35,
+        "bus": 80,
+        "rail": 230,
+        "flight": 0
+      },
+      "lpgKg": 6,
+      "wasteKg": 10
+    }
+  },
+  {
+    "userId": "sample-user-37",
+    "month": "2026-05",
+    "inputs": {
+      "kwh": 252,
+      "diet": "mixed",
+      "km": {
+        "car": 530,
+        "bike": 35,
+        "bus": 70,
+        "rail": 260,
+        "flight": 0
+      },
+      "lpgKg": 5.2,
+      "wasteKg": 9
+    }
+  },
+  {
+    "userId": "sample-user-37",
+    "month": "2026-07",
+    "inputs": {
+      "kwh": 232,
+      "diet": "mixed",
+      "km": {
+        "car": 505,
+        "bike": 30,
+        "bus": 75,
+        "rail": 255,
+        "flight": 0
+      },
+      "lpgKg": 5.5,
+      "wasteKg": 10
+    }
+  },
+  {
+    "userId": "sample-user-37",
+    "month": "2026-09",
+    "inputs": {
+      "kwh": 218,
+      "diet": "mixed",
+      "km": {
+        "car": 440,
+        "bike": 35,
+        "bus": 75,
+        "rail": 240,
+        "flight": 0
+      },
+      "lpgKg": 5.2,
+      "wasteKg": 11
+    }
+  },
+  {
+    "userId": "sample-user-37",
+    "month": "2026-11",
+    "inputs": {
+      "kwh": 172,
+      "diet": "mixed",
+      "km": {
+        "car": 520,
+        "bike": 30,
+        "bus": 85,
+        "rail": 245,
+        "flight": 0
+      },
+      "lpgKg": 4.9,
+      "wasteKg": 9
+    }
+  },
+  {
+    "userId": "sample-user-38",
+    "month": "2025-12",
+    "inputs": {
+      "kwh": 80,
+      "diet": "mixed",
+      "km": {
+        "car": 5,
+        "bike": 50,
+        "bus": 140,
+        "rail": 195,
+        "flight": 650
+      },
+      "lpgKg": 3.4,
+      "wasteKg": 12
+    }
+  },
+  {
+    "userId": "sample-user-38",
+    "month": "2026-01",
+    "inputs": {
+      "kwh": 75,
+      "diet": "mixed",
+      "km": {
+        "car": 5,
+        "bike": 50,
+        "bus": 160,
+        "rail": 190,
+        "flight": 0
+      },
+      "lpgKg": 3.6,
+      "wasteKg": 10
+    }
+  },
+  {
+    "userId": "sample-user-38",
+    "month": "2026-02",
+    "inputs": {
+      "kwh": 80,
+      "diet": "mixed",
+      "km": {
+        "car": 5,
+        "bike": 45,
+        "bus": 165,
+        "rail": 215,
+        "flight": 0
+      },
+      "lpgKg": 3.9,
+      "wasteKg": 11
+    }
+  },
+  {
+    "userId": "sample-user-38",
+    "month": "2026-04",
+    "inputs": {
+      "kwh": 139,
+      "diet": "mixed",
+      "km": {
+        "car": 5,
+        "bike": 55,
+        "bus": 140,
+        "rail": 195,
+        "flight": 0
+      },
+      "lpgKg": 3.7,
+      "wasteKg": 11
+    }
+  },
+  {
+    "userId": "sample-user-38",
+    "month": "2026-05",
+    "inputs": {
+      "kwh": 155,
+      "diet": "mixed",
+      "km": {
+        "car": 5,
+        "bike": 50,
+        "bus": 160,
+        "rail": 220,
+        "flight": 0
+      },
+      "lpgKg": 3.4,
+      "wasteKg": 12
+    }
+  },
+  {
+    "userId": "sample-user-38",
+    "month": "2026-06",
+    "inputs": {
+      "kwh": 147,
+      "diet": "mixed",
+      "km": {
+        "car": 5,
+        "bike": 55,
+        "bus": 170,
+        "rail": 195,
+        "flight": 0
+      },
+      "lpgKg": 3.4,
+      "wasteKg": 12
+    }
+  },
+  {
+    "userId": "sample-user-38",
+    "month": "2026-07",
+    "inputs": {
+      "kwh": 111,
+      "diet": "mixed",
+      "km": {
+        "car": 5,
+        "bike": 50,
+        "bus": 160,
+        "rail": 205,
+        "flight": 0
+      },
+      "lpgKg": 3.4,
+      "wasteKg": 11
+    }
+  },
+  {
+    "userId": "sample-user-38",
+    "month": "2026-08",
+    "inputs": {
+      "kwh": 121,
+      "diet": "mixed",
+      "km": {
+        "car": 5,
+        "bike": 45,
+        "bus": 140,
+        "rail": 180,
+        "flight": 0
+      },
+      "lpgKg": 3.3,
+      "wasteKg": 12
+    }
+  },
+  {
+    "userId": "sample-user-38",
+    "month": "2026-10",
+    "inputs": {
+      "kwh": 113,
+      "diet": "mixed",
+      "km": {
+        "car": 5,
+        "bike": 55,
+        "bus": 145,
+        "rail": 195,
+        "flight": 0
+      },
+      "lpgKg": 3.9,
+      "wasteKg": 12
+    }
+  },
+  {
+    "userId": "sample-user-38",
+    "month": "2026-11",
+    "inputs": {
+      "kwh": 80,
+      "diet": "mixed",
+      "km": {
+        "car": 5,
+        "bike": 50,
+        "bus": 165,
+        "rail": 175,
+        "flight": 0
+      },
+      "lpgKg": 3.7,
+      "wasteKg": 12
+    }
+  },
+  {
+    "userId": "sample-user-39",
+    "month": "2025-12",
+    "inputs": {
+      "kwh": 230,
+      "diet": "vegan",
+      "km": {
+        "car": 495,
+        "bike": 95,
+        "bus": 25,
+        "rail": 65,
+        "flight": 0
+      },
+      "lpgKg": 5.8,
+      "wasteKg": 27
+    }
+  },
+  {
+    "userId": "sample-user-39",
+    "month": "2026-02",
+    "inputs": {
+      "kwh": 245,
+      "diet": "vegan",
+      "km": {
+        "car": 455,
+        "bike": 85,
+        "bus": 30,
+        "rail": 50,
+        "flight": 0
+      },
+      "lpgKg": 4.9,
+      "wasteKg": 29
+    }
+  },
+  {
+    "userId": "sample-user-39",
+    "month": "2026-03",
+    "inputs": {
+      "kwh": 283,
+      "diet": "vegan",
+      "km": {
+        "car": 470,
+        "bike": 80,
+        "bus": 30,
+        "rail": 60,
+        "flight": 0
+      },
+      "lpgKg": 5,
+      "wasteKg": 28
+    }
+  },
+  {
+    "userId": "sample-user-39",
+    "month": "2026-04",
+    "inputs": {
+      "kwh": 349,
+      "diet": "vegan",
+      "km": {
+        "car": 500,
+        "bike": 85,
+        "bus": 35,
+        "rail": 50,
+        "flight": 0
+      },
+      "lpgKg": 5.5,
+      "wasteKg": 27
+    }
+  },
+  {
+    "userId": "sample-user-39",
+    "month": "2026-05",
+    "inputs": {
+      "kwh": 387,
+      "diet": "vegan",
+      "km": {
+        "car": 500,
+        "bike": 90,
+        "bus": 30,
+        "rail": 60,
+        "flight": 0
+      },
+      "lpgKg": 5.7,
+      "wasteKg": 27
+    }
+  },
+  {
+    "userId": "sample-user-39",
+    "month": "2026-06",
+    "inputs": {
+      "kwh": 360,
+      "diet": "vegan",
+      "km": {
+        "car": 400,
+        "bike": 90,
+        "bus": 35,
+        "rail": 55,
+        "flight": 0
+      },
+      "lpgKg": 6.1,
+      "wasteKg": 23
+    }
+  },
+  {
+    "userId": "sample-user-39",
+    "month": "2026-07",
+    "inputs": {
+      "kwh": 244,
+      "diet": "vegan",
+      "km": {
+        "car": 395,
+        "bike": 100,
+        "bus": 30,
+        "rail": 65,
+        "flight": 2100
+      },
+      "lpgKg": 4.9,
+      "wasteKg": 27
+    }
+  },
+  {
+    "userId": "sample-user-39",
+    "month": "2026-08",
+    "inputs": {
+      "kwh": 264,
+      "diet": "vegan",
+      "km": {
+        "car": 395,
+        "bike": 90,
+        "bus": 40,
+        "rail": 60,
+        "flight": 950
+      },
+      "lpgKg": 5.5,
+      "wasteKg": 24
+    }
+  },
+  {
+    "userId": "sample-user-39",
+    "month": "2026-09",
+    "inputs": {
+      "kwh": 230,
+      "diet": "vegan",
+      "km": {
+        "car": 400,
+        "bike": 95,
+        "bus": 35,
+        "rail": 55,
+        "flight": 0
+      },
+      "lpgKg": 5.1,
+      "wasteKg": 22
+    }
+  },
+  {
+    "userId": "sample-user-39",
+    "month": "2026-10",
+    "inputs": {
+      "kwh": 201,
+      "diet": "vegan",
+      "km": {
+        "car": 350,
+        "bike": 80,
+        "bus": 35,
+        "rail": 55,
+        "flight": 0
+      },
+      "lpgKg": 5.4,
+      "wasteKg": 20
+    }
+  },
+  {
+    "userId": "sample-user-39",
+    "month": "2026-11",
+    "inputs": {
+      "kwh": 185,
+      "diet": "vegan",
+      "km": {
+        "car": 360,
+        "bike": 80,
+        "bus": 40,
+        "rail": 50,
+        "flight": 1750
+      },
+      "lpgKg": 6.2,
+      "wasteKg": 20
+    }
+  },
+  {
+    "userId": "sample-user-40",
+    "month": "2025-12",
+    "inputs": {
+      "kwh": 179,
+      "diet": "vegetarian",
+      "km": {
+        "car": 350,
+        "bike": 45,
+        "bus": 35,
+        "rail": 220,
+        "flight": 0
+      },
+      "lpgKg": 4.9,
+      "wasteKg": 21
+    }
+  },
+  {
+    "userId": "sample-user-40",
+    "month": "2026-01",
+    "inputs": {
+      "kwh": 147,
+      "diet": "vegetarian",
+      "km": {
+        "car": 335,
+        "bike": 45,
+        "bus": 35,
+        "rail": 235,
+        "flight": 0
+      },
+      "lpgKg": 4.8,
+      "wasteKg": 18
+    }
+  },
+  {
+    "userId": "sample-user-40",
+    "month": "2026-02",
+    "inputs": {
+      "kwh": 198,
+      "diet": "vegetarian",
+      "km": {
+        "car": 350,
+        "bike": 40,
+        "bus": 40,
+        "rail": 270,
+        "flight": 0
+      },
+      "lpgKg": 4.4,
+      "wasteKg": 19
+    }
+  },
+  {
+    "userId": "sample-user-40",
+    "month": "2026-03",
+    "inputs": {
+      "kwh": 223,
+      "diet": "vegetarian",
+      "km": {
+        "car": 310,
+        "bike": 40,
+        "bus": 35,
+        "rail": 220,
+        "flight": 0
+      },
+      "lpgKg": 5.2,
+      "wasteKg": 21
+    }
+  },
+  {
+    "userId": "sample-user-40",
+    "month": "2026-04",
+    "inputs": {
+      "kwh": 293,
+      "diet": "vegetarian",
+      "km": {
+        "car": 375,
+        "bike": 45,
+        "bus": 35,
+        "rail": 245,
+        "flight": 0
+      },
+      "lpgKg": 5.2,
+      "wasteKg": 17
+    }
+  },
+  {
+    "userId": "sample-user-40",
+    "month": "2026-05",
+    "inputs": {
+      "kwh": 318,
+      "diet": "vegetarian",
+      "km": {
+        "car": 310,
+        "bike": 45,
+        "bus": 35,
+        "rail": 225,
+        "flight": 0
+      },
+      "lpgKg": 4.6,
+      "wasteKg": 19
+    }
+  },
+  {
+    "userId": "sample-user-40",
+    "month": "2026-06",
+    "inputs": {
+      "kwh": 278,
+      "diet": "vegetarian",
+      "km": {
+        "car": 285,
+        "bike": 40,
+        "bus": 40,
+        "rail": 245,
+        "flight": 0
+      },
+      "lpgKg": 4.4,
+      "wasteKg": 18
+    }
+  },
+  {
+    "userId": "sample-user-40",
+    "month": "2026-07",
+    "inputs": {
+      "kwh": 247,
+      "diet": "vegetarian",
+      "km": {
+        "car": 365,
+        "bike": 40,
+        "bus": 35,
+        "rail": 235,
+        "flight": 0
+      },
+      "lpgKg": 5.1,
+      "wasteKg": 20
+    }
+  },
+  {
+    "userId": "sample-user-40",
+    "month": "2026-09",
+    "inputs": {
+      "kwh": 242,
+      "diet": "vegetarian",
+      "km": {
+        "car": 365,
+        "bike": 45,
+        "bus": 40,
+        "rail": 215,
+        "flight": 0
+      },
+      "lpgKg": 4.3,
+      "wasteKg": 21
+    }
+  },
+  {
+    "userId": "sample-user-40",
+    "month": "2026-10",
+    "inputs": {
+      "kwh": 226,
+      "diet": "vegetarian",
+      "km": {
+        "car": 315,
+        "bike": 45,
+        "bus": 35,
+        "rail": 220,
+        "flight": 0
+      },
+      "lpgKg": 4.8,
+      "wasteKg": 18
+    }
+  },
+  {
+    "userId": "sample-user-40",
+    "month": "2026-11",
+    "inputs": {
+      "kwh": 180,
+      "diet": "vegetarian",
+      "km": {
+        "car": 285,
+        "bike": 45,
+        "bus": 35,
+        "rail": 225,
+        "flight": 0
+      },
+      "lpgKg": 4.1,
+      "wasteKg": 21
+    }
+  },
+  {
+    "userId": "sample-user-41",
+    "month": "2026-02",
+    "inputs": {
+      "kwh": 200,
+      "diet": "mixed",
+      "km": {
+        "car": 665,
+        "bike": 25,
+        "bus": 15,
+        "rail": 110,
+        "flight": 2300
+      },
+      "lpgKg": 6,
+      "wasteKg": 16
+    }
+  },
+  {
+    "userId": "sample-user-41",
+    "month": "2026-03",
+    "inputs": {
+      "kwh": 243,
+      "diet": "mixed",
+      "km": {
+        "car": 690,
+        "bike": 20,
+        "bus": 15,
+        "rail": 105,
+        "flight": 0
+      },
+      "lpgKg": 5.8,
+      "wasteKg": 17
+    }
+  },
+  {
+    "userId": "sample-user-41",
+    "month": "2026-04",
+    "inputs": {
+      "kwh": 281,
+      "diet": "mixed",
+      "km": {
+        "car": 645,
+        "bike": 20,
+        "bus": 20,
+        "rail": 105,
+        "flight": 1350
+      },
+      "lpgKg": 5.3,
+      "wasteKg": 17
+    }
+  },
+  {
+    "userId": "sample-user-41",
+    "month": "2026-05",
+    "inputs": {
+      "kwh": 319,
+      "diet": "mixed",
+      "km": {
+        "car": 635,
+        "bike": 25,
+        "bus": 20,
+        "rail": 125,
+        "flight": 2300
+      },
+      "lpgKg": 5,
+      "wasteKg": 17
+    }
+  },
+  {
+    "userId": "sample-user-41",
+    "month": "2026-07",
+    "inputs": {
+      "kwh": 264,
+      "diet": "mixed",
+      "km": {
+        "car": 615,
+        "bike": 20,
+        "bus": 15,
+        "rail": 115,
+        "flight": 1250
+      },
+      "lpgKg": 5.9,
+      "wasteKg": 14
+    }
+  },
+  {
+    "userId": "sample-user-41",
+    "month": "2026-09",
+    "inputs": {
+      "kwh": 242,
+      "diet": "mixed",
+      "km": {
+        "car": 535,
+        "bike": 25,
+        "bus": 20,
+        "rail": 105,
+        "flight": 0
+      },
+      "lpgKg": 5,
+      "wasteKg": 15
+    }
+  },
+  {
+    "userId": "sample-user-41",
+    "month": "2026-10",
+    "inputs": {
+      "kwh": 188,
+      "diet": "mixed",
+      "km": {
+        "car": 520,
+        "bike": 25,
+        "bus": 20,
+        "rail": 120,
+        "flight": 0
+      },
+      "lpgKg": 5.4,
+      "wasteKg": 14
+    }
+  },
+  {
+    "userId": "sample-user-41",
+    "month": "2026-11",
+    "inputs": {
+      "kwh": 179,
+      "diet": "mixed",
+      "km": {
+        "car": 480,
+        "bike": 25,
+        "bus": 20,
+        "rail": 105,
+        "flight": 1250
+      },
+      "lpgKg": 5.2,
+      "wasteKg": 14
+    }
+  },
+  {
+    "userId": "sample-user-42",
+    "month": "2025-12",
+    "inputs": {
+      "kwh": 234,
+      "diet": "vegetarian",
+      "km": {
+        "car": 945,
+        "bike": 0,
+        "bus": 45,
+        "rail": 55,
+        "flight": 0
+      },
+      "lpgKg": 8.6,
+      "wasteKg": 28
+    }
+  },
+  {
+    "userId": "sample-user-42",
+    "month": "2026-01",
+    "inputs": {
+      "kwh": 229,
+      "diet": "vegetarian",
+      "km": {
+        "car": 930,
+        "bike": 0,
+        "bus": 50,
+        "rail": 55,
+        "flight": 0
+      },
+      "lpgKg": 8,
+      "wasteKg": 26
+    }
+  },
+  {
+    "userId": "sample-user-42",
+    "month": "2026-02",
+    "inputs": {
+      "kwh": 209,
+      "diet": "vegetarian",
+      "km": {
+        "car": 770,
+        "bike": 0,
+        "bus": 50,
+        "rail": 60,
+        "flight": 0
+      },
+      "lpgKg": 7.9,
+      "wasteKg": 28
+    }
+  },
+  {
+    "userId": "sample-user-42",
+    "month": "2026-03",
+    "inputs": {
+      "kwh": 268,
+      "diet": "vegetarian",
+      "km": {
+        "car": 725,
+        "bike": 0,
+        "bus": 45,
+        "rail": 55,
+        "flight": 0
+      },
+      "lpgKg": 7.6,
+      "wasteKg": 26
+    }
+  },
+  {
+    "userId": "sample-user-42",
+    "month": "2026-05",
+    "inputs": {
+      "kwh": 357,
+      "diet": "vegetarian",
+      "km": {
+        "car": 805,
+        "bike": 0,
+        "bus": 60,
+        "rail": 55,
+        "flight": 0
+      },
+      "lpgKg": 8.6,
+      "wasteKg": 26
+    }
+  },
+  {
+    "userId": "sample-user-42",
+    "month": "2026-07",
+    "inputs": {
+      "kwh": 235,
+      "diet": "vegetarian",
+      "km": {
+        "car": 785,
+        "bike": 0,
+        "bus": 50,
+        "rail": 65,
+        "flight": 0
+      },
+      "lpgKg": 8,
+      "wasteKg": 22
+    }
+  },
+  {
+    "userId": "sample-user-42",
+    "month": "2026-09",
+    "inputs": {
+      "kwh": 225,
+      "diet": "vegetarian",
+      "km": {
+        "car": 725,
+        "bike": 0,
+        "bus": 60,
+        "rail": 65,
+        "flight": 0
+      },
+      "lpgKg": 7.9,
+      "wasteKg": 20
+    }
+  },
+  {
+    "userId": "sample-user-42",
+    "month": "2026-10",
+    "inputs": {
+      "kwh": 220,
+      "diet": "vegetarian",
+      "km": {
+        "car": 685,
+        "bike": 0,
+        "bus": 60,
+        "rail": 65,
+        "flight": 0
+      },
+      "lpgKg": 8.2,
+      "wasteKg": 22
+    }
+  },
+  {
+    "userId": "sample-user-42",
+    "month": "2026-11",
+    "inputs": {
+      "kwh": 181,
+      "diet": "vegetarian",
+      "km": {
+        "car": 565,
+        "bike": 0,
+        "bus": 65,
+        "rail": 65,
+        "flight": 0
+      },
+      "lpgKg": 7.1,
+      "wasteKg": 21
+    }
+  },
+  {
+    "userId": "sample-user-43",
+    "month": "2026-06",
+    "inputs": {
+      "kwh": 268,
+      "diet": "vegetarian",
+      "km": {
+        "car": 745,
+        "bike": 45,
+        "bus": 40,
+        "rail": 190,
+        "flight": 0
+      },
+      "lpgKg": 3.5,
+      "wasteKg": 19
+    }
+  },
+  {
+    "userId": "sample-user-43",
+    "month": "2026-08",
+    "inputs": {
+      "kwh": 200,
+      "diet": "vegetarian",
+      "km": {
+        "car": 665,
+        "bike": 40,
+        "bus": 35,
+        "rail": 190,
+        "flight": 0
+      },
+      "lpgKg": 4.1,
+      "wasteKg": 17
+    }
+  },
+  {
+    "userId": "sample-user-43",
+    "month": "2026-09",
+    "inputs": {
+      "kwh": 205,
+      "diet": "vegetarian",
+      "km": {
+        "car": 645,
+        "bike": 35,
+        "bus": 35,
+        "rail": 200,
+        "flight": 1650
+      },
+      "lpgKg": 3.3,
+      "wasteKg": 18
+    }
+  },
+  {
+    "userId": "sample-user-43",
+    "month": "2026-10",
+    "inputs": {
+      "kwh": 189,
+      "diet": "vegetarian",
+      "km": {
+        "car": 560,
+        "bike": 45,
+        "bus": 40,
+        "rail": 210,
+        "flight": 0
+      },
+      "lpgKg": 4,
+      "wasteKg": 15
+    }
+  },
+  {
+    "userId": "sample-user-43",
+    "month": "2026-11",
+    "inputs": {
+      "kwh": 131,
+      "diet": "vegetarian",
+      "km": {
+        "car": 675,
+        "bike": 45,
+        "bus": 40,
+        "rail": 185,
+        "flight": 0
+      },
+      "lpgKg": 4.1,
+      "wasteKg": 18
+    }
+  },
+  {
+    "userId": "sample-user-44",
+    "month": "2025-12",
+    "inputs": {
+      "kwh": 74,
+      "diet": "vegetarian",
+      "km": {
+        "car": 15,
+        "bike": 540,
+        "bus": 35,
+        "rail": 0,
+        "flight": 0
+      },
+      "lpgKg": 4.7,
+      "wasteKg": 11
+    }
+  },
+  {
+    "userId": "sample-user-44",
+    "month": "2026-01",
+    "inputs": {
+      "kwh": 80,
+      "diet": "vegetarian",
+      "km": {
+        "car": 15,
+        "bike": 515,
+        "bus": 35,
+        "rail": 0,
+        "flight": 950
+      },
+      "lpgKg": 4.4,
+      "wasteKg": 11
+    }
+  },
+  {
+    "userId": "sample-user-44",
+    "month": "2026-02",
+    "inputs": {
+      "kwh": 90,
+      "diet": "vegetarian",
+      "km": {
+        "car": 15,
+        "bike": 560,
+        "bus": 40,
+        "rail": 0,
+        "flight": 0
+      },
+      "lpgKg": 4.4,
+      "wasteKg": 11
+    }
+  },
+  {
+    "userId": "sample-user-44",
+    "month": "2026-04",
+    "inputs": {
+      "kwh": 128,
+      "diet": "vegetarian",
+      "km": {
+        "car": 15,
+        "bike": 570,
+        "bus": 45,
+        "rail": 0,
+        "flight": 0
+      },
+      "lpgKg": 4,
+      "wasteKg": 10
+    }
+  },
+  {
+    "userId": "sample-user-44",
+    "month": "2026-05",
+    "inputs": {
+      "kwh": 128,
+      "diet": "vegetarian",
+      "km": {
+        "car": 15,
+        "bike": 530,
+        "bus": 40,
+        "rail": 0,
+        "flight": 0
+      },
+      "lpgKg": 4.2,
+      "wasteKg": 10
+    }
+  },
+  {
+    "userId": "sample-user-44",
+    "month": "2026-06",
+    "inputs": {
+      "kwh": 124,
+      "diet": "vegetarian",
+      "km": {
+        "car": 10,
+        "bike": 505,
+        "bus": 45,
+        "rail": 0,
+        "flight": 0
+      },
+      "lpgKg": 4.3,
+      "wasteKg": 9
+    }
+  },
+  {
+    "userId": "sample-user-44",
+    "month": "2026-07",
+    "inputs": {
+      "kwh": 91,
+      "diet": "vegetarian",
+      "km": {
+        "car": 10,
+        "bike": 480,
+        "bus": 40,
+        "rail": 0,
+        "flight": 0
+      },
+      "lpgKg": 4.8,
+      "wasteKg": 9
+    }
+  },
+  {
+    "userId": "sample-user-44",
+    "month": "2026-08",
+    "inputs": {
+      "kwh": 83,
+      "diet": "vegetarian",
+      "km": {
+        "car": 10,
+        "bike": 540,
+        "bus": 50,
+        "rail": 0,
+        "flight": 0
+      },
+      "lpgKg": 4.8,
+      "wasteKg": 10
+    }
+  },
+  {
+    "userId": "sample-user-44",
+    "month": "2026-09",
+    "inputs": {
+      "kwh": 78,
+      "diet": "vegetarian",
+      "km": {
+        "car": 10,
+        "bike": 565,
+        "bus": 45,
+        "rail": 0,
+        "flight": 0
+      },
+      "lpgKg": 3.9,
+      "wasteKg": 8
+    }
+  },
+  {
+    "userId": "sample-user-44",
+    "month": "2026-10",
+    "inputs": {
+      "kwh": 73,
+      "diet": "vegetarian",
+      "km": {
+        "car": 10,
+        "bike": 495,
+        "bus": 45,
+        "rail": 0,
+        "flight": 0
+      },
+      "lpgKg": 4.2,
+      "wasteKg": 8
+    }
+  },
+  {
+    "userId": "sample-user-44",
+    "month": "2026-11",
+    "inputs": {
+      "kwh": 62,
+      "diet": "vegetarian",
+      "km": {
+        "car": 10,
+        "bike": 470,
+        "bus": 45,
+        "rail": 0,
+        "flight": 0
+      },
+      "lpgKg": 4,
+      "wasteKg": 9
+    }
+  },
+  {
+    "userId": "sample-user-45",
+    "month": "2025-12",
+    "inputs": {
+      "kwh": 240,
+      "diet": "vegetarian",
+      "km": {
+        "car": 655,
+        "bike": 105,
+        "bus": 45,
+        "rail": 70,
+        "flight": 0
+      },
+      "lpgKg": 5.2,
+      "wasteKg": 32
+    }
+  },
+  {
+    "userId": "sample-user-45",
+    "month": "2026-01",
+    "inputs": {
+      "kwh": 276,
+      "diet": "vegetarian",
+      "km": {
+        "car": 570,
+        "bike": 100,
+        "bus": 45,
+        "rail": 75,
+        "flight": 1200
+      },
+      "lpgKg": 5.9,
+      "wasteKg": 32
+    }
+  },
+  {
+    "userId": "sample-user-45",
+    "month": "2026-02",
+    "inputs": {
+      "kwh": 254,
+      "diet": "vegetarian",
+      "km": {
+        "car": 630,
+        "bike": 100,
+        "bus": 45,
+        "rail": 65,
+        "flight": 0
+      },
+      "lpgKg": 5.6,
+      "wasteKg": 28
+    }
+  },
+  {
+    "userId": "sample-user-45",
+    "month": "2026-03",
+    "inputs": {
+      "kwh": 345,
+      "diet": "vegetarian",
+      "km": {
+        "car": 520,
+        "bike": 110,
+        "bus": 45,
+        "rail": 75,
+        "flight": 0
+      },
+      "lpgKg": 5.1,
+      "wasteKg": 27
+    }
+  },
+  {
+    "userId": "sample-user-45",
+    "month": "2026-04",
+    "inputs": {
+      "kwh": 414,
+      "diet": "vegetarian",
+      "km": {
+        "car": 600,
+        "bike": 105,
+        "bus": 55,
+        "rail": 75,
+        "flight": 0
+      },
+      "lpgKg": 6.4,
+      "wasteKg": 29
+    }
+  },
+  {
+    "userId": "sample-user-45",
+    "month": "2026-05",
+    "inputs": {
+      "kwh": 447,
+      "diet": "vegetarian",
+      "km": {
+        "car": 485,
+        "bike": 105,
+        "bus": 45,
+        "rail": 70,
+        "flight": 800
+      },
+      "lpgKg": 5.1,
+      "wasteKg": 26
+    }
+  },
+  {
+    "userId": "sample-user-45",
+    "month": "2026-06",
+    "inputs": {
+      "kwh": 407,
+      "diet": "vegetarian",
+      "km": {
+        "car": 465,
+        "bike": 110,
+        "bus": 50,
+        "rail": 65,
+        "flight": 0
+      },
+      "lpgKg": 5.3,
+      "wasteKg": 27
+    }
+  },
+  {
+    "userId": "sample-user-45",
+    "month": "2026-09",
+    "inputs": {
+      "kwh": 297,
+      "diet": "vegetarian",
+      "km": {
+        "car": 465,
+        "bike": 125,
+        "bus": 55,
+        "rail": 65,
+        "flight": 0
+      },
+      "lpgKg": 5.8,
+      "wasteKg": 24
+    }
+  },
+  {
+    "userId": "sample-user-45",
+    "month": "2026-10",
+    "inputs": {
+      "kwh": 238,
+      "diet": "vegetarian",
+      "km": {
+        "car": 440,
+        "bike": 110,
+        "bus": 55,
+        "rail": 75,
+        "flight": 0
+      },
+      "lpgKg": 5.7,
+      "wasteKg": 25
+    }
+  },
+  {
+    "userId": "sample-user-45",
+    "month": "2026-11",
+    "inputs": {
+      "kwh": 238,
+      "diet": "vegetarian",
+      "km": {
+        "car": 515,
+        "bike": 115,
+        "bus": 60,
+        "rail": 70,
+        "flight": 0
+      },
+      "lpgKg": 5.2,
+      "wasteKg": 25
+    }
+  },
+  {
+    "userId": "sample-user-46",
+    "month": "2026-02",
+    "inputs": {
+      "kwh": 179,
+      "diet": "vegan",
+      "km": {
+        "car": 575,
+        "bike": 20,
+        "bus": 25,
+        "rail": 165,
+        "flight": 0
+      },
+      "lpgKg": 4.1,
+      "wasteKg": 15
+    }
+  },
+  {
+    "userId": "sample-user-46",
+    "month": "2026-03",
+    "inputs": {
+      "kwh": 185,
+      "diet": "vegan",
+      "km": {
+        "car": 490,
+        "bike": 20,
+        "bus": 25,
+        "rail": 150,
+        "flight": 0
+      },
+      "lpgKg": 3.8,
+      "wasteKg": 15
+    }
+  },
+  {
+    "userId": "sample-user-46",
+    "month": "2026-04",
+    "inputs": {
+      "kwh": 229,
+      "diet": "vegan",
+      "km": {
+        "car": 570,
+        "bike": 20,
+        "bus": 25,
+        "rail": 165,
+        "flight": 950
+      },
+      "lpgKg": 4.5,
+      "wasteKg": 16
+    }
+  },
+  {
+    "userId": "sample-user-46",
+    "month": "2026-05",
+    "inputs": {
+      "kwh": 252,
+      "diet": "vegan",
+      "km": {
+        "car": 475,
+        "bike": 20,
+        "bus": 25,
+        "rail": 155,
+        "flight": 1300
+      },
+      "lpgKg": 3.8,
+      "wasteKg": 13
+    }
+  },
+  {
+    "userId": "sample-user-46",
+    "month": "2026-06",
+    "inputs": {
+      "kwh": 219,
+      "diet": "vegan",
+      "km": {
+        "car": 510,
+        "bike": 20,
+        "bus": 25,
+        "rail": 185,
+        "flight": 2200
+      },
+      "lpgKg": 4.2,
+      "wasteKg": 15
+    }
+  },
+  {
+    "userId": "sample-user-46",
+    "month": "2026-07",
+    "inputs": {
+      "kwh": 209,
+      "diet": "vegan",
+      "km": {
+        "car": 510,
+        "bike": 20,
+        "bus": 30,
+        "rail": 180,
+        "flight": 2900
+      },
+      "lpgKg": 3.8,
+      "wasteKg": 12
+    }
+  },
+  {
+    "userId": "sample-user-46",
+    "month": "2026-08",
+    "inputs": {
+      "kwh": 172,
+      "diet": "vegan",
+      "km": {
+        "car": 500,
+        "bike": 20,
+        "bus": 30,
+        "rail": 165,
+        "flight": 0
+      },
+      "lpgKg": 4.7,
+      "wasteKg": 13
+    }
+  },
+  {
+    "userId": "sample-user-46",
+    "month": "2026-09",
+    "inputs": {
+      "kwh": 158,
+      "diet": "vegan",
+      "km": {
+        "car": 430,
+        "bike": 25,
+        "bus": 30,
+        "rail": 145,
+        "flight": 0
+      },
+      "lpgKg": 4.2,
+      "wasteKg": 12
+    }
+  },
+  {
+    "userId": "sample-user-46",
+    "month": "2026-10",
+    "inputs": {
+      "kwh": 163,
+      "diet": "vegan",
+      "km": {
+        "car": 465,
+        "bike": 20,
+        "bus": 25,
+        "rail": 165,
+        "flight": 1100
+      },
+      "lpgKg": 4.7,
+      "wasteKg": 13
+    }
+  },
+  {
+    "userId": "sample-user-46",
+    "month": "2026-11",
+    "inputs": {
+      "kwh": 122,
+      "diet": "vegan",
+      "km": {
+        "car": 465,
+        "bike": 20,
+        "bus": 30,
+        "rail": 175,
+        "flight": 0
+      },
+      "lpgKg": 3.9,
+      "wasteKg": 11
+    }
+  },
+  {
+    "userId": "sample-user-47",
+    "month": "2026-06",
+    "inputs": {
+      "kwh": 242,
+      "diet": "mixed",
+      "km": {
+        "car": 280,
+        "bike": 100,
+        "bus": 105,
+        "rail": 255,
+        "flight": 0
+      },
+      "lpgKg": 4.6,
+      "wasteKg": 15
+    }
+  },
+  {
+    "userId": "sample-user-47",
+    "month": "2026-08",
+    "inputs": {
+      "kwh": 205,
+      "diet": "mixed",
+      "km": {
+        "car": 280,
+        "bike": 95,
+        "bus": 105,
+        "rail": 290,
+        "flight": 0
+      },
+      "lpgKg": 4.2,
+      "wasteKg": 14
+    }
+  },
+  {
+    "userId": "sample-user-47",
+    "month": "2026-11",
+    "inputs": {
+      "kwh": 155,
+      "diet": "mixed",
+      "km": {
+        "car": 240,
+        "bike": 90,
+        "bus": 95,
+        "rail": 275,
+        "flight": 0
+      },
+      "lpgKg": 4,
+      "wasteKg": 15
+    }
+  },
+  {
+    "userId": "sample-user-48",
+    "month": "2026-06",
+    "inputs": {
+      "kwh": 194,
+      "diet": "pescatarian",
+      "km": {
+        "car": 10,
+        "bike": 465,
+        "bus": 5,
+        "rail": 70,
+        "flight": 0
+      },
+      "lpgKg": 6.1,
+      "wasteKg": 19
+    }
+  },
+  {
+    "userId": "sample-user-48",
+    "month": "2026-07",
+    "inputs": {
+      "kwh": 158,
+      "diet": "pescatarian",
+      "km": {
+        "car": 10,
+        "bike": 395,
+        "bus": 5,
+        "rail": 65,
+        "flight": 0
+      },
+      "lpgKg": 5.2,
+      "wasteKg": 16
+    }
+  },
+  {
+    "userId": "sample-user-48",
+    "month": "2026-08",
+    "inputs": {
+      "kwh": 141,
+      "diet": "pescatarian",
+      "km": {
+        "car": 10,
+        "bike": 380,
+        "bus": 5,
+        "rail": 65,
+        "flight": 0
+      },
+      "lpgKg": 5,
+      "wasteKg": 19
+    }
+  },
+  {
+    "userId": "sample-user-48",
+    "month": "2026-09",
+    "inputs": {
+      "kwh": 135,
+      "diet": "pescatarian",
+      "km": {
+        "car": 10,
+        "bike": 380,
+        "bus": 5,
+        "rail": 65,
+        "flight": 0
+      },
+      "lpgKg": 5.5,
+      "wasteKg": 18
+    }
+  },
+  {
+    "userId": "sample-user-48",
+    "month": "2026-10",
+    "inputs": {
+      "kwh": 149,
+      "diet": "pescatarian",
+      "km": {
+        "car": 10,
+        "bike": 400,
+        "bus": 5,
+        "rail": 60,
+        "flight": 0
+      },
+      "lpgKg": 6,
+      "wasteKg": 18
+    }
+  },
+  {
+    "userId": "sample-user-48",
+    "month": "2026-11",
+    "inputs": {
+      "kwh": 123,
+      "diet": "pescatarian",
+      "km": {
+        "car": 10,
+        "bike": 375,
+        "bus": 5,
+        "rail": 70,
+        "flight": 0
+      },
+      "lpgKg": 5.1,
+      "wasteKg": 18
+    }
+  }
+]
